@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seabeacon"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "sgp4", "pyproj", "pyserial", "pyyaml", "pydantic>=2", "fastapi", "uvicorn", "httpx", "shapely", "contourpy", "psutil", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest", "hypothesis", "ruff"]
+sdr = ["pyrtlsdr"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["hil: needs hardware"]
+
+[tool.ruff]
+line-length = 120

@@ -1,0 +1,73 @@
+# config/default.yaml  -  every tunable lives here. Values marked ASSUMPTION must be tuned or measured.
+run:
+  mode: virtual              # real | hil | virtual | replay
+  data_dir: data
+node:
+  beacon_port: auto          # serial port of the beacon ESP32 (auto = first matching CP210x/CH340)
+  receiver_port: auto
+  baud: 115200
+radio:
+  nominal_hz: 433920000      # nominal carrier; receiver and solver know this
+  sf: 9                      # chosen after test T2 (7..12)
+  bw_khz: 125.0
+  cr: 5                      # 4/5
+  tx_power_dbm: 8            # PA_BOOST range +2..+17; keep radiated ERP <= 10 mW (docs/HARDWARE.md)
+  fei_sign: 1                # +1 or -1: verified in test T1
+  fei_lsb_hz: 0.131          # FEI register step at 125 kHz (informational; resolution, not accuracy)
+  fstep_hz: 61.03515625      # RegFrf step = 32 MHz / 2^19
+timing:
+  serial_latency_ms: 15      # ASSUMPTION until measured with SYNC round trips
+  host_clock: monotonic
+hil:
+  epoch_interval_s: 12.0     # real-time pass: one epoch every 12 s (about 62 epochs in a 745 s pass)
+  train_len: 4               # packets per epoch (sub-step weighting), resolution = fstep/train_len
+  guard_s: 0.05
+  duty_cycle_limit: 0.10     # regulatory (G.S.R. 347(E)); planner refuses plans above this
+  elevation_mask_deg: 5.0    # no packets when the emulated satellite is below this
+  time_compression: 1.0      # 1.0 = real time (validation). If > 1, shorten ONLY the idle gap; never the intra-packet rate
+pass:
+  tle_file: config/tle/default.tle
+  pass_start_utc: auto       # chosen by tools/find_passes.py for the virtual position
+  truth_position: {lat: 13.0, lon: 82.0}   # HIDDEN from the solver (used only by scenario controller and evaluator)
+virtual_radio:              # used only in VIRTUAL mode (software model of beacon + receiver)
+  crystal_bias_sd_hz: 3000.0
+  crystal_drift_sd_hz_s: 0.02
+  fei_noise_sd_hz: 10.0      # ASSUMPTION until test T2
+  fei_step_hz: 0.131
+  packet_error_rate: 0.02
+solver:
+  min_epochs: 4
+  min_span_s: 300
+  max_elevation_gate_deg: 75
+  min_elevation_gate_deg: 10
+  fit_drift: true
+  sigma_fei_hz: 10.0         # per-packet FEI sigma; replace with test T2 result per SF
+  residual_gate_sigma: 3.0
+  c_ls: 1.5                  # covariance inflation, ASSUMPTION until NEES calibration
+ekf:
+  step_s: 300
+  q_pos_m: 15.0
+  q_bias_mps: 0.0035
+  p0_bias_mps: 0.10
+  gate_chi2: 13.8
+  c_ekf: 1.0
+drift:
+  object_class: fishing_vessel_default
+  leeway_json: config/leeway_classes.json   # build from published/OpenDrift tables; never invent coefficients
+  crosswind_flip_per_h: 0.04
+  wind_sigma_mps: 1.5        # ASSUMPTION
+  wind_dir_sigma_deg: 15     # ASSUMPTION
+  current_sigma_mps: 0.07    # ASSUMPTION
+  n_particles: 500
+  horizon_h: 24
+  lead_times_h: [1, 3, 6, 12, 24]
+env:
+  provider: open-meteo
+  cache_dir: data/env_cache
+  timeout_s: 5
+  fallback: synthetic        # synthetic | cache_only
+api: {host: 127.0.0.1, port: 8000}
+rescue:
+  file_drop: {enabled: true, dir: data/alerts}
+  ack_via_receiver: false    # optional Tier-4 feature
+logging: {level: INFO}

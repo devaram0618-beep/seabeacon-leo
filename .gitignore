@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets & local overrides (NEVER commit)
+config/local.yaml
+.env
+.env.*
+*.pem
+*.key
+
+# Runtime data & logs (keep directory placeholders via .gitkeep)
+data/iq/*
+!data/iq/.gitkeep
+data/runs/*
+!data/runs/.gitkeep
+data/truth/*
+!data/truth/.gitkeep
+data/env_cache/*
+!data/env_cache/.gitkeep
+data/alerts/*
+!data/alerts/.gitkeep
+data/geo/*
+!data/geo/.gitkeep
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/proposed_calibration_patch.yaml
+
+# Node / Dashboard build output
+node_modules/
+web/node_modules/
+web/dist/
+
+# Firmware / PlatformIO
+.pio/
+.vscode/
+
+# Scratch / preview renders
+docs/round1_assets/pdf_preview/
+docs/round1_assets/round1_deck.html
+.DS_Store
+Thumbs.db

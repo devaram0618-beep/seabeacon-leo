@@ -1,0 +1,2567 @@
+{
+  "metadata": {
+    "source": "OpenDrift OBJECTPROP.DAT (USCG Allen & Plourde 1999; Allen 2005; Breivik et al. 2012)",
+    "source_url": "https://raw.githubusercontent.com/OpenDrift/opendrift/master/opendrift/models/OBJECTPROP.DAT",
+    "license": "GPL-2.0 (OpenDrift table provenance)",
+    "units_verified_against": "https://raw.githubusercontent.com/OpenDrift/opendrift/master/opendrift/models/leeway.py",
+    "default_alias": {
+      "fishing_vessel_default": "FISHING-VESSEL-1"
+    },
+    "count": 85
+  },
+  "aliases": {
+    "fishing_vessel_default": "FISHING-VESSEL-1"
+  },
+  "classes": {
+    "PIW-1": {
+      "obj_key": "PIW-1",
+      "obj_id": 1,
+      "description": "Person-in-water (PIW), unknown state (mean values)",
+      "dw_slope": 0.0096,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.12,
+      "cwr_slope": 0.0054,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.094,
+      "cwl_slope": -0.0054,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.094,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 0.96,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 12.0,
+        "CWRSLOPE_pct": 0.54,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 9.4,
+        "CWLSLOPE_pct": -0.54,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 9.4
+      }
+    },
+    "PIW-2": {
+      "obj_key": "PIW-2",
+      "obj_id": 2,
+      "description": ">PIW, vertical PFD type III conscious",
+      "dw_slope": 0.0048,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.083,
+      "cwr_slope": 0.0015,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.067,
+      "cwl_slope": -0.0015,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.067,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 0.48,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 8.3,
+        "CWRSLOPE_pct": 0.15,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 6.7,
+        "CWLSLOPE_pct": -0.15,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 6.7
+      }
+    },
+    "PIW-3": {
+      "obj_key": "PIW-3",
+      "obj_id": 3,
+      "description": ">PIW, sitting, PFD type I or II",
+      "dw_slope": 0.016,
+      "dw_offset_mps": -0.0398,
+      "dw_std_mps": 0.0242,
+      "cwr_slope": 0.0013,
+      "cwr_offset_mps": 0.0033,
+      "cwr_std_mps": 0.021099999999999997,
+      "cwl_slope": -0.0013,
+      "cwl_offset_mps": -0.0033,
+      "cwl_std_mps": 0.021099999999999997,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.6,
+        "DWOFFSET_cm_s": -3.98,
+        "DWSTD_cm_s": 2.42,
+        "CWRSLOPE_pct": 0.13,
+        "CWROFFSET_cm_s": 0.33,
+        "CWRSTD_cm_s": 2.11,
+        "CWLSLOPE_pct": -0.13,
+        "CWLOFFSET_cm_s": -0.33,
+        "CWLSTD_cm_s": 2.11
+      }
+    },
+    "PIW-4": {
+      "obj_key": "PIW-4",
+      "obj_id": 4,
+      "description": ">PIW, survival suit (face up)",
+      "dw_slope": 0.0171,
+      "dw_offset_mps": 0.011200000000000002,
+      "dw_std_mps": 0.0393,
+      "cwr_slope": 0.013600000000000001,
+      "cwr_offset_mps": -0.033,
+      "cwr_std_mps": 0.0171,
+      "cwl_slope": -0.0013,
+      "cwl_offset_mps": -0.0265,
+      "cwl_std_mps": 0.016200000000000003,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.71,
+        "DWOFFSET_cm_s": 1.12,
+        "DWSTD_cm_s": 3.93,
+        "CWRSLOPE_pct": 1.36,
+        "CWROFFSET_cm_s": -3.3,
+        "CWRSTD_cm_s": 1.71,
+        "CWLSLOPE_pct": -0.13,
+        "CWLOFFSET_cm_s": -2.65,
+        "CWLSTD_cm_s": 1.62
+      }
+    },
+    "PIW-5": {
+      "obj_key": "PIW-5",
+      "obj_id": 5,
+      "description": ">PIW, scuba suit (face up)",
+      "dw_slope": 0.0063,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.053,
+      "cwr_slope": 0.0031,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.045,
+      "cwl_slope": -0.0031,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.045,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 0.63,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 5.3,
+        "CWRSLOPE_pct": 0.31,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 4.5,
+        "CWLSLOPE_pct": -0.31,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 4.5
+      }
+    },
+    "PIW-6": {
+      "obj_key": "PIW-6",
+      "obj_id": 6,
+      "description": ">PIW, deceased (face down)",
+      "dw_slope": 0.01117,
+      "dw_offset_mps": 0.102,
+      "dw_std_mps": 0.0304,
+      "cwr_slope": 0.0004,
+      "cwr_offset_mps": 0.039,
+      "cwr_std_mps": 0.0405,
+      "cwl_slope": -0.0004,
+      "cwl_offset_mps": -0.039,
+      "cwl_std_mps": 0.0405,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.117,
+        "DWOFFSET_cm_s": 10.2,
+        "DWSTD_cm_s": 3.04,
+        "CWRSLOPE_pct": 0.04,
+        "CWROFFSET_cm_s": 3.9,
+        "CWRSTD_cm_s": 4.05,
+        "CWLSLOPE_pct": -0.04,
+        "CWLOFFSET_cm_s": -3.9,
+        "CWLSTD_cm_s": 4.05
+      }
+    },
+    "LIFE-RAFT-DB-10": {
+      "obj_key": "LIFE-RAFT-DB-10",
+      "obj_id": 7,
+      "description": "Life raft, deep ballast (DB) system, general, unknown capacity and loading (mean values)",
+      "dw_slope": 0.0352,
+      "dw_offset_mps": -0.025,
+      "dw_std_mps": 0.061,
+      "cwr_slope": 0.0062,
+      "cwr_offset_mps": -0.03,
+      "cwr_std_mps": 0.035,
+      "cwl_slope": -0.0045000000000000005,
+      "cwl_offset_mps": -0.002,
+      "cwl_std_mps": 0.036000000000000004,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.52,
+        "DWOFFSET_cm_s": -2.5,
+        "DWSTD_cm_s": 6.1,
+        "CWRSLOPE_pct": 0.62,
+        "CWROFFSET_cm_s": -3.0,
+        "CWRSTD_cm_s": 3.5,
+        "CWLSLOPE_pct": -0.45,
+        "CWLOFFSET_cm_s": -0.2,
+        "CWLSTD_cm_s": 3.6
+      }
+    },
+    "LIFE-RAFT-DB-11": {
+      "obj_key": "LIFE-RAFT-DB-11",
+      "obj_id": 8,
+      "description": ">4-14 person capacity, deep ballast system, canopy (average)",
+      "dw_slope": 0.035,
+      "dw_offset_mps": -0.018000000000000002,
+      "dw_std_mps": 0.064,
+      "cwr_slope": 0.0078000000000000005,
+      "cwr_offset_mps": -0.036000000000000004,
+      "cwr_std_mps": 0.036000000000000004,
+      "cwl_slope": -0.004699999999999999,
+      "cwl_offset_mps": -0.001,
+      "cwl_std_mps": 0.039,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.5,
+        "DWOFFSET_cm_s": -1.8,
+        "DWSTD_cm_s": 6.4,
+        "CWRSLOPE_pct": 0.78,
+        "CWROFFSET_cm_s": -3.6,
+        "CWRSTD_cm_s": 3.6,
+        "CWLSLOPE_pct": -0.47,
+        "CWLOFFSET_cm_s": -0.1,
+        "CWLSTD_cm_s": 3.9
+      }
+    },
+    "LIFE-RAFT-DB-12": {
+      "obj_key": "LIFE-RAFT-DB-12",
+      "obj_id": 9,
+      "description": ">>4-14 person capacity, deep ballast system, no drogue",
+      "dw_slope": 0.0375,
+      "dw_offset_mps": -0.023,
+      "dw_std_mps": 0.044000000000000004,
+      "cwr_slope": 0.0078000000000000005,
+      "cwr_offset_mps": -0.036000000000000004,
+      "cwr_std_mps": 0.036000000000000004,
+      "cwl_slope": -0.004699999999999999,
+      "cwl_offset_mps": -0.001,
+      "cwl_std_mps": 0.039,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.75,
+        "DWOFFSET_cm_s": -2.3,
+        "DWSTD_cm_s": 4.4,
+        "CWRSLOPE_pct": 0.78,
+        "CWROFFSET_cm_s": -3.6,
+        "CWRSTD_cm_s": 3.6,
+        "CWLSLOPE_pct": -0.47,
+        "CWLOFFSET_cm_s": -0.1,
+        "CWLSTD_cm_s": 3.9
+      }
+    },
+    "LIFE-RAFT-DB-13": {
+      "obj_key": "LIFE-RAFT-DB-13",
+      "obj_id": 10,
+      "description": ">>>4-14 person capacity, deep ballast system, canopy, no drogue, light loading",
+      "dw_slope": 0.0375,
+      "dw_offset_mps": -0.0232,
+      "dw_std_mps": 0.0451,
+      "cwr_slope": 0.01,
+      "cwr_offset_mps": -0.053099999999999994,
+      "cwr_std_mps": 0.0391,
+      "cwl_slope": -0.004699999999999999,
+      "cwl_offset_mps": -0.0014000000000000002,
+      "cwl_std_mps": 0.0391,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.75,
+        "DWOFFSET_cm_s": -2.32,
+        "DWSTD_cm_s": 4.51,
+        "CWRSLOPE_pct": 1.0,
+        "CWROFFSET_cm_s": -5.31,
+        "CWRSTD_cm_s": 3.91,
+        "CWLSLOPE_pct": -0.47,
+        "CWLOFFSET_cm_s": -0.14,
+        "CWLSTD_cm_s": 3.91
+      }
+    },
+    "LIFE-RAFT-DB-14": {
+      "obj_key": "LIFE-RAFT-DB-14",
+      "obj_id": 11,
+      "description": ">>>4-14 person capacity, deep ballast system, no drogue, heavy loading",
+      "dw_slope": 0.0359,
+      "dw_offset_mps": -0.0192,
+      "dw_std_mps": 0.0256,
+      "cwr_slope": 0.0048,
+      "cwr_offset_mps": -0.0016,
+      "cwr_std_mps": 0.0217,
+      "cwl_slope": -0.0048,
+      "cwl_offset_mps": 0.0016,
+      "cwl_std_mps": 0.0217,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.59,
+        "DWOFFSET_cm_s": -1.92,
+        "DWSTD_cm_s": 2.56,
+        "CWRSLOPE_pct": 0.48,
+        "CWROFFSET_cm_s": -0.16,
+        "CWRSTD_cm_s": 2.17,
+        "CWLSLOPE_pct": -0.48,
+        "CWLOFFSET_cm_s": 0.16,
+        "CWLSTD_cm_s": 2.17
+      }
+    },
+    "LIFE-RAFT-DB-15": {
+      "obj_key": "LIFE-RAFT-DB-15",
+      "obj_id": 12,
+      "description": ">>4-14 person capacity, deep ballast system, canopy, with drogue (average)",
+      "dw_slope": 0.0191,
+      "dw_offset_mps": 0.009000000000000001,
+      "dw_std_mps": 0.016,
+      "cwr_slope": 0.0078000000000000005,
+      "cwr_offset_mps": -0.036000000000000004,
+      "cwr_std_mps": 0.036000000000000004,
+      "cwl_slope": -0.004699999999999999,
+      "cwl_offset_mps": -0.001,
+      "cwl_std_mps": 0.039,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.91,
+        "DWOFFSET_cm_s": 0.9,
+        "DWSTD_cm_s": 1.6,
+        "CWRSLOPE_pct": 0.78,
+        "CWROFFSET_cm_s": -3.6,
+        "CWRSTD_cm_s": 3.6,
+        "CWLSLOPE_pct": -0.47,
+        "CWLOFFSET_cm_s": -0.1,
+        "CWLSTD_cm_s": 3.9
+      }
+    },
+    "LIFE-RAFT-DB-16": {
+      "obj_key": "LIFE-RAFT-DB-16",
+      "obj_id": 13,
+      "description": ">>>4-14 person capacity, deep ballast system, canopy, with drogue, light loading",
+      "dw_slope": 0.0195,
+      "dw_offset_mps": -0.0053,
+      "dw_std_mps": 0.0359,
+      "cwr_slope": 0.0021,
+      "cwr_offset_mps": 0.0129,
+      "cwr_std_mps": 0.0215,
+      "cwl_slope": -0.0021,
+      "cwl_offset_mps": -0.0129,
+      "cwl_std_mps": 0.0215,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.95,
+        "DWOFFSET_cm_s": -0.53,
+        "DWSTD_cm_s": 3.59,
+        "CWRSLOPE_pct": 0.21,
+        "CWROFFSET_cm_s": 1.29,
+        "CWRSTD_cm_s": 2.15,
+        "CWLSLOPE_pct": -0.21,
+        "CWLOFFSET_cm_s": -1.29,
+        "CWLSTD_cm_s": 2.15
+      }
+    },
+    "LIFE-RAFT-DB-17": {
+      "obj_key": "LIFE-RAFT-DB-17",
+      "obj_id": 14,
+      "description": ">>>4-14 person capacity, deep ballast system, canopy, with drogue, heavy loading",
+      "dw_slope": 0.0219,
+      "dw_offset_mps": -0.0096,
+      "dw_std_mps": 0.0101,
+      "cwr_slope": 0.0139,
+      "cwr_offset_mps": -0.079,
+      "cwr_std_mps": 0.0146,
+      "cwl_slope": -0.0139,
+      "cwl_offset_mps": 0.079,
+      "cwl_std_mps": 0.0146,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.19,
+        "DWOFFSET_cm_s": -0.96,
+        "DWSTD_cm_s": 1.01,
+        "CWRSLOPE_pct": 1.39,
+        "CWROFFSET_cm_s": -7.9,
+        "CWRSTD_cm_s": 1.46,
+        "CWLSLOPE_pct": -1.39,
+        "CWLOFFSET_cm_s": 7.9,
+        "CWLSTD_cm_s": 1.46
+      }
+    },
+    "LIFE-RAFT-DB-18": {
+      "obj_key": "LIFE-RAFT-DB-18",
+      "obj_id": 15,
+      "description": ">15-50 person capacity, deep ballast system, canopy, general (mean values)",
+      "dw_slope": 0.0368,
+      "dw_offset_mps": -0.0496,
+      "dw_std_mps": 0.0537,
+      "cwr_slope": 0.0034000000000000002,
+      "cwr_offset_mps": -0.018500000000000003,
+      "cwr_std_mps": 0.025,
+      "cwl_slope": -0.0049,
+      "cwl_offset_mps": 0.0158,
+      "cwl_std_mps": 0.0263,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.68,
+        "DWOFFSET_cm_s": -4.96,
+        "DWSTD_cm_s": 5.37,
+        "CWRSLOPE_pct": 0.34,
+        "CWROFFSET_cm_s": -1.85,
+        "CWRSTD_cm_s": 2.5,
+        "CWLSLOPE_pct": -0.49,
+        "CWLOFFSET_cm_s": 1.58,
+        "CWLSTD_cm_s": 2.63
+      }
+    },
+    "LIFE-RAFT-DB-19": {
+      "obj_key": "LIFE-RAFT-DB-19",
+      "obj_id": 16,
+      "description": ">>15-50 person capacity, deep ballast system, canopy, no drogue, light loading",
+      "dw_slope": 0.0393,
+      "dw_offset_mps": -0.033,
+      "dw_std_mps": 0.0301,
+      "cwr_slope": 0.0038,
+      "cwr_offset_mps": -0.0333,
+      "cwr_std_mps": 0.0216,
+      "cwl_slope": -0.0059,
+      "cwl_offset_mps": 0.0159,
+      "cwl_std_mps": 0.022799999999999997,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.93,
+        "DWOFFSET_cm_s": -3.3,
+        "DWSTD_cm_s": 3.01,
+        "CWRSLOPE_pct": 0.38,
+        "CWROFFSET_cm_s": -3.33,
+        "CWRSTD_cm_s": 2.16,
+        "CWLSLOPE_pct": -0.59,
+        "CWLOFFSET_cm_s": 1.59,
+        "CWLSTD_cm_s": 2.28
+      }
+    },
+    "LIFE-RAFT-DB-20": {
+      "obj_key": "LIFE-RAFT-DB-20",
+      "obj_id": 17,
+      "description": ">>15-50 person capacity, deep ballast system, canopy, with drogue, heavy loading",
+      "dw_slope": 0.0315,
+      "dw_offset_mps": -0.0449,
+      "dw_std_mps": 0.0335,
+      "cwr_slope": 0.0039000000000000003,
+      "cwr_offset_mps": -0.018000000000000002,
+      "cwr_std_mps": 0.025,
+      "cwl_slope": -0.0038,
+      "cwl_offset_mps": 0.0298,
+      "cwl_std_mps": 0.016399999999999998,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.15,
+        "DWOFFSET_cm_s": -4.49,
+        "DWSTD_cm_s": 3.35,
+        "CWRSLOPE_pct": 0.39,
+        "CWROFFSET_cm_s": -1.8,
+        "CWRSTD_cm_s": 2.5,
+        "CWLSLOPE_pct": -0.38,
+        "CWLOFFSET_cm_s": 2.98,
+        "CWLSTD_cm_s": 1.64
+      }
+    },
+    "LIFE-RAFT-DB-21": {
+      "obj_key": "LIFE-RAFT-DB-21",
+      "obj_id": 18,
+      "description": "Deep ballast system, general (mean values), capsized",
+      "dw_slope": 0.0088,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.025,
+      "cwr_slope": 0.0018,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.024,
+      "cwl_slope": -0.0018,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.024,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 0.88,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 2.5,
+        "CWRSLOPE_pct": 0.18,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 2.4,
+        "CWLSLOPE_pct": -0.18,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 2.4
+      }
+    },
+    "LIFE-RAFT-DB-22": {
+      "obj_key": "LIFE-RAFT-DB-22",
+      "obj_id": 19,
+      "description": "Deep ballast system, general (mean values), swamped",
+      "dw_slope": 0.009899999999999999,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.024,
+      "cwr_slope": 0.0014000000000000002,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.023,
+      "cwl_slope": -0.0014000000000000002,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.023,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 0.99,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 2.4,
+        "CWRSLOPE_pct": 0.14,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 2.3,
+        "CWLSLOPE_pct": -0.14,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 2.3
+      }
+    },
+    "LIFE-RAFT-SB-6": {
+      "obj_key": "LIFE-RAFT-SB-6",
+      "obj_id": 20,
+      "description": "Life-raft, shallow ballast (SB) system AND canopy, general (mean values)",
+      "dw_slope": 0.0268,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.12,
+      "cwr_slope": 0.011000000000000001,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.094,
+      "cwl_slope": -0.011000000000000001,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.094,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.68,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 12.0,
+        "CWRSLOPE_pct": 1.1,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 9.4,
+        "CWLSLOPE_pct": -1.1,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 9.4
+      }
+    },
+    "LIFE-RAFT-SB-7": {
+      "obj_key": "LIFE-RAFT-SB-7",
+      "obj_id": 21,
+      "description": ">Life-raft, shallow ballast system, canopy, no drogue",
+      "dw_slope": 0.0296,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.015,
+      "cwr_slope": 0.0121,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.017,
+      "cwl_slope": -0.0121,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.017,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.96,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 1.5,
+        "CWRSLOPE_pct": 1.21,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 1.7,
+        "CWLSLOPE_pct": -1.21,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 1.7
+      }
+    },
+    "LIFE-RAFT-SB-8": {
+      "obj_key": "LIFE-RAFT-SB-8",
+      "obj_id": 22,
+      "description": ">Life-raft, shallow ballast system AND canopy, with drogue",
+      "dw_slope": 0.0231,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.04,
+      "cwr_slope": 0.0095,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.035,
+      "cwl_slope": -0.0095,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.035,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.31,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 4.0,
+        "CWRSLOPE_pct": 0.95,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 3.5,
+        "CWLSLOPE_pct": -0.95,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 3.5
+      }
+    },
+    "LIFE-RAFT-SB-9": {
+      "obj_key": "LIFE-RAFT-SB-9",
+      "obj_id": 23,
+      "description": "Life-raft, shallow ballast system AND canopy, capsized",
+      "dw_slope": 0.0168,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.024,
+      "cwr_slope": 0.0024,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.024,
+      "cwl_slope": -0.0024,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.024,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.68,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 2.4,
+        "CWRSLOPE_pct": 0.24,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 2.4,
+        "CWLSLOPE_pct": -0.24,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 2.4
+      }
+    },
+    "LIFE-RAFT-SB-10": {
+      "obj_key": "LIFE-RAFT-SB-10",
+      "obj_id": 24,
+      "description": "Life Raft - Shallow ballast, canopy, Navy Sub Escape (SEIE) 1-man raft, NO drogue",
+      "dw_slope": 0.033,
+      "dw_offset_mps": -0.039,
+      "dw_std_mps": 0.042,
+      "cwr_slope": 0.005,
+      "cwr_offset_mps": 0.07,
+      "cwr_std_mps": 0.057,
+      "cwl_slope": 0.001,
+      "cwl_offset_mps": -0.062,
+      "cwl_std_mps": 0.036000000000000004,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.3,
+        "DWOFFSET_cm_s": -3.9,
+        "DWSTD_cm_s": 4.2,
+        "CWRSLOPE_pct": 0.5,
+        "CWROFFSET_cm_s": 7.0,
+        "CWRSTD_cm_s": 5.7,
+        "CWLSLOPE_pct": 0.1,
+        "CWLOFFSET_cm_s": -6.2,
+        "CWLSTD_cm_s": 3.6
+      }
+    },
+    "LIFE-RAFT-SB-11": {
+      "obj_key": "LIFE-RAFT-SB-11",
+      "obj_id": 25,
+      "description": "Life Raft - Shallow ballast, canopy, Navy Sub Escape (SEIE) 1-man raft, with drogue",
+      "dw_slope": 0.017,
+      "dw_offset_mps": -0.039,
+      "dw_std_mps": 0.042,
+      "cwr_slope": 0.0,
+      "cwr_offset_mps": 0.057,
+      "cwr_std_mps": 0.033,
+      "cwl_slope": 0.0,
+      "cwl_offset_mps": -0.034,
+      "cwl_std_mps": 0.022000000000000002,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.7,
+        "DWOFFSET_cm_s": -3.9,
+        "DWSTD_cm_s": 4.2,
+        "CWRSLOPE_pct": 0.0,
+        "CWROFFSET_cm_s": 5.7,
+        "CWRSTD_cm_s": 3.3,
+        "CWLSLOPE_pct": 0.0,
+        "CWLOFFSET_cm_s": -3.4,
+        "CWLSTD_cm_s": 2.2
+      }
+    },
+    "LIFE-RAFT-NB-1": {
+      "obj_key": "LIFE-RAFT-NB-1",
+      "obj_id": 26,
+      "description": "Life-raft, no ballast (NB) system, general (mean values)",
+      "dw_slope": 0.037000000000000005,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.12,
+      "cwr_slope": 0.019799999999999998,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.094,
+      "cwl_slope": -0.019799999999999998,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.094,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.7,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 12.0,
+        "CWRSLOPE_pct": 1.98,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 9.4,
+        "CWLSLOPE_pct": -1.98,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 9.4
+      }
+    },
+    "LIFE-RAFT-NB-2": {
+      "obj_key": "LIFE-RAFT-NB-2",
+      "obj_id": 27,
+      "description": ">Life-raft, no ballast system, no canopy, no drogue",
+      "dw_slope": 0.053399999999999996,
+      "dw_offset_mps": 0.09910000000000001,
+      "dw_std_mps": 0.09820000000000001,
+      "cwr_slope": 0.0226,
+      "cwr_offset_mps": 0.0104,
+      "cwr_std_mps": 0.0908,
+      "cwl_slope": -0.0226,
+      "cwl_offset_mps": -0.0104,
+      "cwl_std_mps": 0.0908,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 5.34,
+        "DWOFFSET_cm_s": 9.91,
+        "DWSTD_cm_s": 9.82,
+        "CWRSLOPE_pct": 2.26,
+        "CWROFFSET_cm_s": 1.04,
+        "CWRSTD_cm_s": 9.08,
+        "CWLSLOPE_pct": -2.26,
+        "CWLOFFSET_cm_s": -1.04,
+        "CWLSTD_cm_s": 9.08
+      }
+    },
+    "LIFE-RAFT-NB-3": {
+      "obj_key": "LIFE-RAFT-NB-3",
+      "obj_id": 28,
+      "description": ">Life-raft, no ballast system, no canopy, with drogue",
+      "dw_slope": 0.0315,
+      "dw_offset_mps": -0.0447,
+      "dw_std_mps": 0.04,
+      "cwr_slope": 0.0151,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.05,
+      "cwl_slope": -0.0151,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.05,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.15,
+        "DWOFFSET_cm_s": -4.47,
+        "DWSTD_cm_s": 4.0,
+        "CWRSLOPE_pct": 1.51,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 5.0,
+        "CWLSLOPE_pct": -1.51,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 5.0
+      }
+    },
+    "LIFE-RAFT-NB-4": {
+      "obj_key": "LIFE-RAFT-NB-4",
+      "obj_id": 29,
+      "description": ">Life-raft, no ballast system, with canopy, no drogue",
+      "dw_slope": 0.0339,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.024,
+      "cwr_slope": 0.0149,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.024,
+      "cwl_slope": -0.0149,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.024,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.39,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 2.4,
+        "CWRSLOPE_pct": 1.49,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 2.4,
+        "CWLSLOPE_pct": -1.49,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 2.4
+      }
+    },
+    "LIFE-RAFT-NB-5": {
+      "obj_key": "LIFE-RAFT-NB-5",
+      "obj_id": 30,
+      "description": ">Life-raft, no ballast system, with canopy, with drogue",
+      "dw_slope": 0.0121,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.12,
+      "cwr_slope": 0.0092,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.094,
+      "cwl_slope": -0.0092,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.094,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.21,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 12.0,
+        "CWRSLOPE_pct": 0.92,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 9.4,
+        "CWLSLOPE_pct": -0.92,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 9.4
+      }
+    },
+    "USCG-RESCUE": {
+      "obj_key": "USCG-RESCUE",
+      "obj_id": 31,
+      "description": "Survival Craft - USCG Sea Rescue Kit - 3 ballasted life rafts and 300 meter of line",
+      "dw_slope": 0.0248,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.038,
+      "cwr_slope": 0.0032,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.034,
+      "cwl_slope": -0.0032,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.034,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.48,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 3.8,
+        "CWRSLOPE_pct": 0.32,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 3.4,
+        "CWLSLOPE_pct": -0.32,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 3.4
+      }
+    },
+    "AVIATION-1": {
+      "obj_key": "AVIATION-1",
+      "obj_id": 32,
+      "description": "Life-raft, 4-6 person capacity, no ballast, with canopy, no drogue",
+      "dw_slope": 0.0339,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.024,
+      "cwr_slope": 0.0149,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.024,
+      "cwl_slope": -0.0149,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.024,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.39,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 2.4,
+        "CWRSLOPE_pct": 1.49,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 2.4,
+        "CWLSLOPE_pct": -1.49,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 2.4
+      }
+    },
+    "AVIATION-2": {
+      "obj_key": "AVIATION-2",
+      "obj_id": 33,
+      "description": "Evacuation slide with life-raft, 46 person capacity",
+      "dw_slope": 0.0271,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.038,
+      "cwr_slope": 0.0072,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.034,
+      "cwl_slope": -0.0072,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.034,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.71,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 3.8,
+        "CWRSLOPE_pct": 0.72,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 3.4,
+        "CWLSLOPE_pct": -0.72,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 3.4
+      }
+    },
+    "LIFE-CAPSULE": {
+      "obj_key": "LIFE-CAPSULE",
+      "obj_id": 34,
+      "description": "Survival Craft - SOLAS Hard Shell Life Capsule, 22 man",
+      "dw_slope": 0.0352,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.019,
+      "cwr_slope": 0.0144,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.02,
+      "cwl_slope": -0.0144,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.02,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.52,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 1.9,
+        "CWRSLOPE_pct": 1.44,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 2.0,
+        "CWLSLOPE_pct": -1.44,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 2.0
+      }
+    },
+    "OVATEK-CRAFT-1": {
+      "obj_key": "OVATEK-CRAFT-1",
+      "obj_id": 35,
+      "description": "Survival Craft - Ovatek Hard Shell Life Raft, 4 and 7-man, lightly loaded, no drogue (average)",
+      "dw_slope": 0.0351,
+      "dw_offset_mps": 0.0349,
+      "dw_std_mps": 0.056600000000000004,
+      "cwr_slope": 0.0108,
+      "cwr_offset_mps": -0.0124,
+      "cwr_std_mps": 0.0535,
+      "cwl_slope": -0.01721,
+      "cwl_offset_mps": 0.0467,
+      "cwl_std_mps": 0.062400000000000004,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.51,
+        "DWOFFSET_cm_s": 3.49,
+        "DWSTD_cm_s": 5.66,
+        "CWRSLOPE_pct": 1.08,
+        "CWROFFSET_cm_s": -1.24,
+        "CWRSTD_cm_s": 5.35,
+        "CWLSLOPE_pct": -1.721,
+        "CWLOFFSET_cm_s": 4.67,
+        "CWLSTD_cm_s": 6.24
+      }
+    },
+    "OVATEK-CRAFT-2": {
+      "obj_key": "OVATEK-CRAFT-2",
+      "obj_id": 36,
+      "description": ">Survival Craft - Ovatek Hard Shell Life Raft, 4 man, lightly loaded, no drogue",
+      "dw_slope": 0.038599999999999995,
+      "dw_offset_mps": 0.0001,
+      "dw_std_mps": 0.0275,
+      "cwr_slope": 0.0032,
+      "cwr_offset_mps": 0.0131,
+      "cwr_std_mps": 0.0262,
+      "cwl_slope": -0.0019,
+      "cwl_offset_mps": -0.026699999999999998,
+      "cwl_std_mps": 0.0281,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.86,
+        "DWOFFSET_cm_s": 0.01,
+        "DWSTD_cm_s": 2.75,
+        "CWRSLOPE_pct": 0.32,
+        "CWROFFSET_cm_s": 1.31,
+        "CWRSTD_cm_s": 2.62,
+        "CWLSLOPE_pct": -0.19,
+        "CWLOFFSET_cm_s": -2.67,
+        "CWLSTD_cm_s": 2.81
+      }
+    },
+    "OVATEK-CRAFT-3": {
+      "obj_key": "OVATEK-CRAFT-3",
+      "obj_id": 37,
+      "description": ">Survival Craft - Ovatek Hard Shell Life Raft, 7 man, lightly loaded, no drogue",
+      "dw_slope": 0.0326,
+      "dw_offset_mps": 0.0616,
+      "dw_std_mps": 0.0665,
+      "cwr_slope": 0.0232,
+      "cwr_offset_mps": -0.0733,
+      "cwr_std_mps": 0.04769999999999999,
+      "cwl_slope": -0.021,
+      "cwl_offset_mps": 0.0602,
+      "cwl_std_mps": 0.0535,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.26,
+        "DWOFFSET_cm_s": 6.16,
+        "DWSTD_cm_s": 6.65,
+        "CWRSLOPE_pct": 2.32,
+        "CWROFFSET_cm_s": -7.33,
+        "CWRSTD_cm_s": 4.77,
+        "CWLSLOPE_pct": -2.1,
+        "CWLOFFSET_cm_s": 6.02,
+        "CWLSTD_cm_s": 5.35
+      }
+    },
+    "OVATEK-CRAFT-4": {
+      "obj_key": "OVATEK-CRAFT-4",
+      "obj_id": 38,
+      "description": "Survival Craft - Ovatek Hard Shell Life Raft, 4 and 7-man, fully loaded, drogued (average)",
+      "dw_slope": 0.0104,
+      "dw_offset_mps": 0.029900000000000003,
+      "dw_std_mps": 0.0213,
+      "cwr_slope": 0.00034,
+      "cwr_offset_mps": 0.015700000000000002,
+      "cwr_std_mps": 0.013000000000000001,
+      "cwl_slope": -0.0002,
+      "cwl_offset_mps": -0.0096,
+      "cwl_std_mps": 0.011699999999999999,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.04,
+        "DWOFFSET_cm_s": 2.99,
+        "DWSTD_cm_s": 2.13,
+        "CWRSLOPE_pct": 0.034,
+        "CWROFFSET_cm_s": 1.57,
+        "CWRSTD_cm_s": 1.3,
+        "CWLSLOPE_pct": -0.02,
+        "CWLOFFSET_cm_s": -0.96,
+        "CWLSTD_cm_s": 1.17
+      }
+    },
+    "OVATEK-CRAFT-5": {
+      "obj_key": "OVATEK-CRAFT-5",
+      "obj_id": 39,
+      "description": ">Survival Craft - Ovatek Hard Shell Life Raft, 4 man, fully loaded, drogued",
+      "dw_slope": 0.0109,
+      "dw_offset_mps": 0.0231,
+      "dw_std_mps": 0.0159,
+      "cwr_slope": 0.00027,
+      "cwr_offset_mps": 0.0095,
+      "cwr_std_mps": 0.009899999999999999,
+      "cwl_slope": -0.0007000000000000001,
+      "cwl_offset_mps": -0.0079,
+      "cwl_std_mps": 0.0131,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.09,
+        "DWOFFSET_cm_s": 2.31,
+        "DWSTD_cm_s": 1.59,
+        "CWRSLOPE_pct": 0.027,
+        "CWROFFSET_cm_s": 0.95,
+        "CWRSTD_cm_s": 0.99,
+        "CWLSLOPE_pct": -0.07,
+        "CWLOFFSET_cm_s": -0.79,
+        "CWLSTD_cm_s": 1.31
+      }
+    },
+    "OVATEK-CRAFT-6": {
+      "obj_key": "OVATEK-CRAFT-6",
+      "obj_id": 40,
+      "description": ">Survival Craft - Ovatek Hard Shell Life Raft, 7 man, fully loaded, drogued",
+      "dw_slope": 0.00995,
+      "dw_offset_mps": 0.0346,
+      "dw_std_mps": 0.023399999999999997,
+      "cwr_slope": 0.00023,
+      "cwr_offset_mps": -0.018600000000000002,
+      "cwr_std_mps": 0.0132,
+      "cwl_slope": -5e-05,
+      "cwl_offset_mps": -0.0095,
+      "cwl_std_mps": 0.0088,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 0.995,
+        "DWOFFSET_cm_s": 3.46,
+        "DWSTD_cm_s": 2.34,
+        "CWRSLOPE_pct": 0.023,
+        "CWROFFSET_cm_s": -1.86,
+        "CWRSTD_cm_s": 1.32,
+        "CWLSLOPE_pct": -0.005,
+        "CWLOFFSET_cm_s": -0.95,
+        "CWLSTD_cm_s": 0.88
+      }
+    },
+    "PERSON-POWERED-VESSEL-1": {
+      "obj_key": "PERSON-POWERED-VESSEL-1",
+      "obj_id": 41,
+      "description": "Sea Kayak with person on aft deck",
+      "dw_slope": 0.0116,
+      "dw_offset_mps": 0.1112,
+      "dw_std_mps": 0.0412,
+      "cwr_slope": 0.0040999999999999995,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.043899999999999995,
+      "cwl_slope": -0.0040999999999999995,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.043899999999999995,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.16,
+        "DWOFFSET_cm_s": 11.12,
+        "DWSTD_cm_s": 4.12,
+        "CWRSLOPE_pct": 0.41,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 4.39,
+        "CWLSLOPE_pct": -0.41,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 4.39
+      }
+    },
+    "PERSON-POWERED-VESSEL-2": {
+      "obj_key": "PERSON-POWERED-VESSEL-2",
+      "obj_id": 42,
+      "description": "Surf board with person",
+      "dw_slope": 0.019299999999999998,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.083,
+      "cwr_slope": 0.0051,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.067,
+      "cwl_slope": -0.0051,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.067,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.93,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 8.3,
+        "CWRSLOPE_pct": 0.51,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 6.7,
+        "CWLSLOPE_pct": -0.51,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 6.7
+      }
+    },
+    "PERSON-POWERED-VESSEL-3": {
+      "obj_key": "PERSON-POWERED-VESSEL-3",
+      "obj_id": 43,
+      "description": "Windsurfer with mast and sail in water",
+      "dw_slope": 0.0225,
+      "dw_offset_mps": 0.050300000000000004,
+      "dw_std_mps": 0.025,
+      "cwr_slope": 0.0069,
+      "cwr_offset_mps": -0.013000000000000001,
+      "cwr_std_mps": 0.0296,
+      "cwl_slope": -0.0069,
+      "cwl_offset_mps": 0.013000000000000001,
+      "cwl_std_mps": 0.0296,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.25,
+        "DWOFFSET_cm_s": 5.03,
+        "DWSTD_cm_s": 2.5,
+        "CWRSLOPE_pct": 0.69,
+        "CWROFFSET_cm_s": -1.3,
+        "CWRSTD_cm_s": 2.96,
+        "CWLSLOPE_pct": -0.69,
+        "CWLOFFSET_cm_s": 1.3,
+        "CWLSTD_cm_s": 2.96
+      }
+    },
+    "SKIFF-1": {
+      "obj_key": "SKIFF-1",
+      "obj_id": 44,
+      "description": "Skiff - modified-v, cathedral-hull, runabout outboard powerboat",
+      "dw_slope": 0.0315,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.022000000000000002,
+      "cwr_slope": 0.0129,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.022000000000000002,
+      "cwl_slope": -0.0129,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.022000000000000002,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.15,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 2.2,
+        "CWRSLOPE_pct": 1.29,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 2.2,
+        "CWLSLOPE_pct": -1.29,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 2.2
+      }
+    },
+    "SKIFF-2": {
+      "obj_key": "SKIFF-2",
+      "obj_id": 45,
+      "description": "Skiff, V-hull",
+      "dw_slope": 0.0287,
+      "dw_offset_mps": 0.0398,
+      "dw_std_mps": 0.0333,
+      "cwr_slope": 0.0032,
+      "cwr_offset_mps": -0.029300000000000003,
+      "cwr_std_mps": 0.0253,
+      "cwl_slope": -0.0062,
+      "cwl_offset_mps": 0.0103,
+      "cwl_std_mps": 0.0305,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.87,
+        "DWOFFSET_cm_s": 3.98,
+        "DWSTD_cm_s": 3.33,
+        "CWRSLOPE_pct": 0.32,
+        "CWROFFSET_cm_s": -2.93,
+        "CWRSTD_cm_s": 2.53,
+        "CWLSLOPE_pct": -0.62,
+        "CWLOFFSET_cm_s": 1.03,
+        "CWLSTD_cm_s": 3.05
+      }
+    },
+    "SKIFF-3": {
+      "obj_key": "SKIFF-3",
+      "obj_id": 46,
+      "description": "Skiffs, swamped and capsized",
+      "dw_slope": 0.0165,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.031,
+      "cwr_slope": 0.0039000000000000003,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.028999999999999998,
+      "cwl_slope": -0.0039000000000000003,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.028999999999999998,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.65,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 3.1,
+        "CWRSLOPE_pct": 0.39,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 2.9,
+        "CWLSLOPE_pct": -0.39,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 2.9
+      }
+    },
+    "SKIFF-4": {
+      "obj_key": "SKIFF-4",
+      "obj_id": 47,
+      "description": "Skiff - v-hull bow to stern (aluminum, Norway)",
+      "dw_slope": 0.0252,
+      "dw_offset_mps": 0.13369999999999999,
+      "dw_std_mps": 0.0387,
+      "cwr_slope": 0.010700000000000001,
+      "cwr_offset_mps": -0.0358,
+      "cwr_std_mps": 0.0582,
+      "cwl_slope": -0.010700000000000001,
+      "cwl_offset_mps": 0.0358,
+      "cwl_std_mps": 0.0582,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.52,
+        "DWOFFSET_cm_s": 13.37,
+        "DWSTD_cm_s": 3.87,
+        "CWRSLOPE_pct": 1.07,
+        "CWROFFSET_cm_s": -3.58,
+        "CWRSTD_cm_s": 5.82,
+        "CWLSLOPE_pct": -1.07,
+        "CWLOFFSET_cm_s": 3.58,
+        "CWLSTD_cm_s": 5.82
+      }
+    },
+    "SPORT-BOAT": {
+      "obj_key": "SPORT-BOAT",
+      "obj_id": 48,
+      "description": "Sport boat, no canvas (*1), modified V-hull",
+      "dw_slope": 0.0654,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.03,
+      "cwr_slope": 0.0219,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.027999999999999997,
+      "cwl_slope": -0.0219,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.027999999999999997,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 6.54,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 3.0,
+        "CWRSLOPE_pct": 2.19,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 2.8,
+        "CWLSLOPE_pct": -2.19,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 2.8
+      }
+    },
+    "SPORT-FISHER": {
+      "obj_key": "SPORT-FISHER",
+      "obj_id": 49,
+      "description": "Sport fisher, center console (*2), open cockpit",
+      "dw_slope": 0.0555,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.033,
+      "cwr_slope": 0.0227,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.03,
+      "cwl_slope": -0.0227,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.03,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 5.55,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 3.3,
+        "CWRSLOPE_pct": 2.27,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 3.0,
+        "CWLSLOPE_pct": -2.27,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 3.0
+      }
+    },
+    "FISHING-VESSEL-1": {
+      "obj_key": "FISHING-VESSEL-1",
+      "obj_id": 50,
+      "description": "Fishing vessel, general (mean values)",
+      "dw_slope": 0.024700000000000003,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.12,
+      "cwr_slope": 0.0276,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.094,
+      "cwl_slope": -0.0276,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.094,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.47,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 12.0,
+        "CWRSLOPE_pct": 2.76,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 9.4,
+        "CWLSLOPE_pct": -2.76,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 9.4
+      }
+    },
+    "FISHING-VESSEL-2": {
+      "obj_key": "FISHING-VESSEL-2",
+      "obj_id": 51,
+      "description": "Fishing vessel, Hawaiian Sampan (*3)",
+      "dw_slope": 0.026699999999999998,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.083,
+      "cwr_slope": 0.0298,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.067,
+      "cwl_slope": -0.0298,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.067,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.67,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 8.3,
+        "CWRSLOPE_pct": 2.98,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 6.7,
+        "CWLSLOPE_pct": -2.98,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 6.7
+      }
+    },
+    "FISHING-VESSEL-3": {
+      "obj_key": "FISHING-VESSEL-3",
+      "obj_id": 52,
+      "description": ">Fishing vessel, Japanese side-stern trawler",
+      "dw_slope": 0.027999999999999997,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.083,
+      "cwr_slope": 0.0313,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.067,
+      "cwl_slope": -0.0313,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.067,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.8,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 8.3,
+        "CWRSLOPE_pct": 3.13,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 6.7,
+        "CWLSLOPE_pct": -3.13,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 6.7
+      }
+    },
+    "FISHING-VESSEL-4": {
+      "obj_key": "FISHING-VESSEL-4",
+      "obj_id": 53,
+      "description": ">Fishing vessel, Japanese Longliner (*3)",
+      "dw_slope": 0.024700000000000003,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.083,
+      "cwr_slope": 0.0276,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.067,
+      "cwl_slope": -0.0276,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.067,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.47,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 8.3,
+        "CWRSLOPE_pct": 2.76,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 6.7,
+        "CWLSLOPE_pct": -2.76,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 6.7
+      }
+    },
+    "FISHING-VESSEL-5": {
+      "obj_key": "FISHING-VESSEL-5",
+      "obj_id": 54,
+      "description": ">Fishing vessel, Korean fishing vessel (*4)",
+      "dw_slope": 0.018000000000000002,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.0379,
+      "cwr_slope": 0.020099999999999996,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.033,
+      "cwl_slope": -0.020099999999999996,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.033,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.8,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 3.79,
+        "CWRSLOPE_pct": 2.01,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 3.3,
+        "CWLSLOPE_pct": -2.01,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 3.3
+      }
+    },
+    "FISHING-VESSEL-6": {
+      "obj_key": "FISHING-VESSEL-6",
+      "obj_id": 55,
+      "description": ">Fishing vessel, Gill-netter with rear reel (*3)",
+      "dw_slope": 0.037200000000000004,
+      "dw_offset_mps": -0.0087,
+      "dw_std_mps": 0.0333,
+      "cwr_slope": 0.0141,
+      "cwr_offset_mps": 0.02,
+      "cwr_std_mps": 0.0336,
+      "cwl_slope": -0.0141,
+      "cwl_offset_mps": -0.02,
+      "cwl_std_mps": 0.0336,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.72,
+        "DWOFFSET_cm_s": -0.87,
+        "DWSTD_cm_s": 3.33,
+        "CWRSLOPE_pct": 1.41,
+        "CWROFFSET_cm_s": 2.0,
+        "CWRSTD_cm_s": 3.36,
+        "CWLSLOPE_pct": -1.41,
+        "CWLOFFSET_cm_s": -2.0,
+        "CWLSTD_cm_s": 3.36
+      }
+    },
+    "COASTAL-FREIGHTER": {
+      "obj_key": "COASTAL-FREIGHTER",
+      "obj_id": 56,
+      "description": "Coastal freighter. (*5)",
+      "dw_slope": 0.0187,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.083,
+      "cwr_slope": 0.0209,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.067,
+      "cwl_slope": -0.0209,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.067,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.87,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 8.3,
+        "CWRSLOPE_pct": 2.09,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 6.7,
+        "CWLSLOPE_pct": -2.09,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 6.7
+      }
+    },
+    "SAILBOAT-1": {
+      "obj_key": "SAILBOAT-1",
+      "obj_id": 57,
+      "description": "Sailboat Mono-hull (Average)",
+      "dw_slope": 0.045,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.19399999999999998,
+      "cwr_slope": 0.0495,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.18420000000000003,
+      "cwl_slope": -0.0282,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.2495,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 4.5,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 19.4,
+        "CWRSLOPE_pct": 4.95,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 18.42,
+        "CWLSLOPE_pct": -2.82,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 24.95
+      }
+    },
+    "SAILBOAT-2": {
+      "obj_key": "SAILBOAT-2",
+      "obj_id": 58,
+      "description": ">Sailboat Mono-hull (Dismasted, Average)",
+      "dw_slope": 0.0394,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.1962,
+      "cwr_slope": 0.0398,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.126788,
+      "cwl_slope": -0.0079,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.0213,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.94,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 19.62,
+        "CWRSLOPE_pct": 3.98,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 12.6788,
+        "CWLSLOPE_pct": -0.79,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 2.13
+      }
+    },
+    "SAILBOAT-3": {
+      "obj_key": "SAILBOAT-3",
+      "obj_id": 59,
+      "description": ">>Sailboat Mono-hull (Dismasted - rudder amidships)",
+      "dw_slope": 0.06269999999999999,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.0922,
+      "cwr_slope": 0.0401,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.1234,
+      "cwl_slope": -0.0401,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.1234,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 6.27,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 9.22,
+        "CWRSLOPE_pct": 4.01,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 12.34,
+        "CWLSLOPE_pct": -4.01,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 12.34
+      }
+    },
+    "SAILBOAT-4": {
+      "obj_key": "SAILBOAT-4",
+      "obj_id": 60,
+      "description": ">>Sailboat Mono-hull (Dismasted - rudder missing)",
+      "dw_slope": 0.0242,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.0129,
+      "cwr_slope": 0.0079,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.0217,
+      "cwl_slope": -0.0079,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.0213,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.42,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 1.29,
+        "CWRSLOPE_pct": 0.79,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 2.17,
+        "CWLSLOPE_pct": -0.79,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 2.13
+      }
+    },
+    "SAILBOAT-5": {
+      "obj_key": "SAILBOAT-5",
+      "obj_id": 61,
+      "description": ">Sailboat Mono-hull (Bare-masted,  Average)",
+      "dw_slope": 0.052300000000000006,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.1852,
+      "cwr_slope": 0.058899999999999994,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.1887,
+      "cwl_slope": -0.060899999999999996,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.1858,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 5.23,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 18.52,
+        "CWRSLOPE_pct": 5.89,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 18.87,
+        "CWLSLOPE_pct": -6.09,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 18.58
+      }
+    },
+    "SAILBOAT-6": {
+      "obj_key": "SAILBOAT-6",
+      "obj_id": 62,
+      "description": ">>Sailboat Mono-hull (Bare-masted, rudder amidships)",
+      "dw_slope": 0.0666,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.1656,
+      "cwr_slope": 0.0736,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.1515,
+      "cwl_slope": -0.0753,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.16690000000000002,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 6.66,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 16.56,
+        "CWRSLOPE_pct": 7.36,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 15.15,
+        "CWLSLOPE_pct": -7.53,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 16.69
+      }
+    },
+    "SAILBOAT-6b": {
+      "obj_key": "SAILBOAT-6b",
+      "obj_id": 63,
+      "description": ">>Sailboat Mono-hull (Bare-masted, rudder hove-to)",
+      "dw_slope": 0.0269,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.1048,
+      "cwr_slope": 0.0281,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.1114,
+      "cwl_slope": -0.0401,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.136608,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.69,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 10.48,
+        "CWRSLOPE_pct": 2.81,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 11.14,
+        "CWLSLOPE_pct": -4.01,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 13.6608
+      }
+    },
+    "SAILBOAT-7": {
+      "obj_key": "SAILBOAT-7",
+      "obj_id": 64,
+      "description": "Sailboat Mono-hull, fin keel, shallow draft (was SAILBOAT-2)",
+      "dw_slope": 0.026699999999999998,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.083,
+      "cwr_slope": 0.0298,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.067,
+      "cwl_slope": -0.0298,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.067,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.67,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 8.3,
+        "CWRSLOPE_pct": 2.98,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 6.7,
+        "CWLSLOPE_pct": -2.98,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 6.7
+      }
+    },
+    "SAILBOAT-8": {
+      "obj_key": "SAILBOAT-8",
+      "obj_id": 65,
+      "description": "Sunfish sailing dingy  -  Bare-masted, rudder missing",
+      "dw_slope": 0.0179,
+      "dw_offset_mps": 0.030899999999999997,
+      "dw_std_mps": 0.0404,
+      "cwr_slope": 0.001,
+      "cwr_offset_mps": 0.0353,
+      "cwr_std_mps": 0.0405,
+      "cwl_slope": -0.001,
+      "cwl_offset_mps": -0.0353,
+      "cwl_std_mps": 0.0405,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.79,
+        "DWOFFSET_cm_s": 3.09,
+        "DWSTD_cm_s": 4.04,
+        "CWRSLOPE_pct": 0.1,
+        "CWROFFSET_cm_s": 3.53,
+        "CWRSTD_cm_s": 4.05,
+        "CWLSLOPE_pct": -0.1,
+        "CWLOFFSET_cm_s": -3.53,
+        "CWLSTD_cm_s": 4.05
+      }
+    },
+    "FV-DEBRIS": {
+      "obj_key": "FV-DEBRIS",
+      "obj_id": 66,
+      "description": "Fishing vessel debris",
+      "dw_slope": 0.0197,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.083,
+      "cwr_slope": 0.0036,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.067,
+      "cwl_slope": -0.0036,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.067,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.97,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 8.3,
+        "CWRSLOPE_pct": 0.36,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 6.7,
+        "CWLSLOPE_pct": -0.36,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 6.7
+      }
+    },
+    "SLDMB": {
+      "obj_key": "SLDMB",
+      "obj_id": 67,
+      "description": "Self-locating datum marker buoy - no windage",
+      "dw_slope": 0.0,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.0,
+      "cwr_slope": 0.0,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.0,
+      "cwl_slope": 0.0,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.0,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 0.0,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 0.0,
+        "CWRSLOPE_pct": 0.0,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 0.0,
+        "CWLSLOPE_pct": 0.0,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 0.0
+      }
+    },
+    "SEPIRB": {
+      "obj_key": "SEPIRB",
+      "obj_id": 68,
+      "description": "Navy Submarine EPIRB (SEPIRB)",
+      "dw_slope": 0.004,
+      "dw_offset_mps": -0.018000000000000002,
+      "dw_std_mps": 0.06,
+      "cwr_slope": 0.0,
+      "cwr_offset_mps": 0.061,
+      "cwr_std_mps": 0.046,
+      "cwl_slope": 0.0,
+      "cwl_offset_mps": -0.046,
+      "cwl_std_mps": 0.046,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 0.4,
+        "DWOFFSET_cm_s": -1.8,
+        "DWSTD_cm_s": 6.0,
+        "CWRSLOPE_pct": 0.0,
+        "CWROFFSET_cm_s": 6.1,
+        "CWRSTD_cm_s": 4.6,
+        "CWLSLOPE_pct": 0.0,
+        "CWLOFFSET_cm_s": -4.6,
+        "CWLSTD_cm_s": 4.6
+      }
+    },
+    "BAIT-BOX-1": {
+      "obj_key": "BAIT-BOX-1",
+      "obj_id": 69,
+      "description": "Bait/wharf box, holds a cubic metre of ice, mean values (*6)",
+      "dw_slope": 0.0072,
+      "dw_offset_mps": 0.1518,
+      "dw_std_mps": 0.0559,
+      "cwr_slope": 0.018600000000000002,
+      "cwr_offset_mps": -0.0526,
+      "cwr_std_mps": 0.042,
+      "cwl_slope": -0.018600000000000002,
+      "cwl_offset_mps": 0.0526,
+      "cwl_std_mps": 0.042,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 0.72,
+        "DWOFFSET_cm_s": 15.18,
+        "DWSTD_cm_s": 5.59,
+        "CWRSLOPE_pct": 1.86,
+        "CWROFFSET_cm_s": -5.26,
+        "CWRSTD_cm_s": 4.2,
+        "CWLSLOPE_pct": -1.86,
+        "CWLOFFSET_cm_s": 5.26,
+        "CWLSTD_cm_s": 4.2
+      }
+    },
+    "BAIT-BOX-2": {
+      "obj_key": "BAIT-BOX-2",
+      "obj_id": 70,
+      "description": "Bait/wharf box, holds a cubic metre of ice, lightly loaded",
+      "dw_slope": 0.0253,
+      "dw_offset_mps": 0.0901,
+      "dw_std_mps": 0.0305,
+      "cwr_slope": 0.0109,
+      "cwr_offset_mps": -0.0276,
+      "cwr_std_mps": 0.0414,
+      "cwl_slope": -0.0109,
+      "cwl_offset_mps": 0.0276,
+      "cwl_std_mps": 0.0414,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.53,
+        "DWOFFSET_cm_s": 9.01,
+        "DWSTD_cm_s": 3.05,
+        "CWRSLOPE_pct": 1.09,
+        "CWROFFSET_cm_s": -2.76,
+        "CWRSTD_cm_s": 4.14,
+        "CWLSLOPE_pct": -1.09,
+        "CWLOFFSET_cm_s": 2.76,
+        "CWLSTD_cm_s": 4.14
+      }
+    },
+    "BAIT-BOX-3": {
+      "obj_key": "BAIT-BOX-3",
+      "obj_id": 71,
+      "description": ">Bait/wharf box, holds a cubic metre of ice, full loaded",
+      "dw_slope": 0.0115,
+      "dw_offset_mps": 0.0794,
+      "dw_std_mps": 0.0317,
+      "cwr_slope": 0.0148,
+      "cwr_offset_mps": -0.0032,
+      "cwr_std_mps": 0.029900000000000003,
+      "cwl_slope": -0.0148,
+      "cwl_offset_mps": 0.0032,
+      "cwl_std_mps": 0.029900000000000003,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.15,
+        "DWOFFSET_cm_s": 7.94,
+        "DWSTD_cm_s": 3.17,
+        "CWRSLOPE_pct": 1.48,
+        "CWROFFSET_cm_s": -0.32,
+        "CWRSTD_cm_s": 2.99,
+        "CWLSLOPE_pct": -1.48,
+        "CWLOFFSET_cm_s": 0.32,
+        "CWLSTD_cm_s": 2.99
+      }
+    },
+    "OIL-DRUM": {
+      "obj_key": "OIL-DRUM",
+      "obj_id": 72,
+      "description": "55-gallon (220 l) Oil Drum",
+      "dw_slope": 0.0075,
+      "dw_offset_mps": 0.026600000000000002,
+      "dw_std_mps": 0.028300000000000002,
+      "cwr_slope": 0.0048,
+      "cwr_offset_mps": 0.0288,
+      "cwr_std_mps": 0.0392,
+      "cwl_slope": -0.0045000000000000005,
+      "cwl_offset_mps": -0.0146,
+      "cwl_std_mps": 0.045899999999999996,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 0.75,
+        "DWOFFSET_cm_s": 2.66,
+        "DWSTD_cm_s": 2.83,
+        "CWRSLOPE_pct": 0.48,
+        "CWROFFSET_cm_s": 2.88,
+        "CWRSTD_cm_s": 3.92,
+        "CWLSLOPE_pct": -0.45,
+        "CWLOFFSET_cm_s": -1.46,
+        "CWLSTD_cm_s": 4.59
+      }
+    },
+    "CONTAINER-1": {
+      "obj_key": "CONTAINER-1",
+      "obj_id": 73,
+      "description": "Scaled down (1:3) 40-ft Container (70% submerged)",
+      "dw_slope": 0.0178,
+      "dw_offset_mps": 0.0144,
+      "dw_std_mps": 0.029900000000000003,
+      "cwr_slope": 0.0027,
+      "cwr_offset_mps": -0.024399999999999998,
+      "cwr_std_mps": 0.0231,
+      "cwl_slope": -0.0027,
+      "cwl_offset_mps": 0.024399999999999998,
+      "cwl_std_mps": 0.0231,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.78,
+        "DWOFFSET_cm_s": 1.44,
+        "DWSTD_cm_s": 2.99,
+        "CWRSLOPE_pct": 0.27,
+        "CWROFFSET_cm_s": -2.44,
+        "CWRSTD_cm_s": 2.31,
+        "CWLSLOPE_pct": -0.27,
+        "CWLOFFSET_cm_s": 2.44,
+        "CWLSTD_cm_s": 2.31
+      }
+    },
+    "CONTAINER-2": {
+      "obj_key": "CONTAINER-2",
+      "obj_id": 74,
+      "description": "20-ft Container (80% submerged)",
+      "dw_slope": 0.0125,
+      "dw_offset_mps": 0.039599999999999996,
+      "dw_std_mps": 0.0281,
+      "cwr_slope": 0.0019,
+      "cwr_offset_mps": 0.011399999999999999,
+      "cwr_std_mps": 0.0436,
+      "cwl_slope": -0.0019,
+      "cwl_offset_mps": -0.011399999999999999,
+      "cwl_std_mps": 0.0436,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.25,
+        "DWOFFSET_cm_s": 3.96,
+        "DWSTD_cm_s": 2.81,
+        "CWRSLOPE_pct": 0.19,
+        "CWROFFSET_cm_s": 1.14,
+        "CWRSTD_cm_s": 4.36,
+        "CWLSLOPE_pct": -0.19,
+        "CWLOFFSET_cm_s": -1.14,
+        "CWLSTD_cm_s": 4.36
+      }
+    },
+    "MINE": {
+      "obj_key": "MINE",
+      "obj_id": 75,
+      "description": "WWII L-MK2 mine",
+      "dw_slope": 0.010700000000000001,
+      "dw_offset_mps": 0.0447,
+      "dw_std_mps": 0.0655,
+      "cwr_slope": 0.0040999999999999995,
+      "cwr_offset_mps": 0.0115,
+      "cwr_std_mps": 0.041299999999999996,
+      "cwl_slope": -0.0040999999999999995,
+      "cwl_offset_mps": -0.0115,
+      "cwl_std_mps": 0.041299999999999996,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.07,
+        "DWOFFSET_cm_s": 4.47,
+        "DWSTD_cm_s": 6.55,
+        "CWRSLOPE_pct": 0.41,
+        "CWROFFSET_cm_s": 1.15,
+        "CWRSTD_cm_s": 4.13,
+        "CWLSLOPE_pct": -0.41,
+        "CWLOFFSET_cm_s": -1.15,
+        "CWLSTD_cm_s": 4.13
+      }
+    },
+    "REFUGEE-RAFT-1": {
+      "obj_key": "REFUGEE-RAFT-1",
+      "obj_id": 76,
+      "description": "Immigration vessel, Cuban refugee-raft, no sail (*7)",
+      "dw_slope": 0.015600000000000001,
+      "dw_offset_mps": 0.083,
+      "dw_std_mps": 0.015300000000000001,
+      "cwr_slope": 0.00078,
+      "cwr_offset_mps": 0.027000000000000003,
+      "cwr_std_mps": 0.0152,
+      "cwl_slope": -0.00078,
+      "cwl_offset_mps": -0.027000000000000003,
+      "cwl_std_mps": 0.0152,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.56,
+        "DWOFFSET_cm_s": 8.3,
+        "DWSTD_cm_s": 1.53,
+        "CWRSLOPE_pct": 0.078,
+        "CWROFFSET_cm_s": 2.7,
+        "CWRSTD_cm_s": 1.52,
+        "CWLSLOPE_pct": -0.078,
+        "CWLOFFSET_cm_s": -2.7,
+        "CWLSTD_cm_s": 1.52
+      }
+    },
+    "REFUGEE-RAFT-2": {
+      "obj_key": "REFUGEE-RAFT-2",
+      "obj_id": 77,
+      "description": "Immigration vessel, Cuban refugee-raft, with sail (*7)",
+      "dw_slope": 0.0643,
+      "dw_offset_mps": -0.0347,
+      "dw_std_mps": 0.0363,
+      "cwr_slope": 0.0222,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.0712,
+      "cwl_slope": -0.0222,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.0712,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 6.43,
+        "DWOFFSET_cm_s": -3.47,
+        "DWSTD_cm_s": 3.63,
+        "CWRSLOPE_pct": 2.22,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 7.12,
+        "CWLSLOPE_pct": -2.22,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 7.12
+      }
+    },
+    "SEWAGE": {
+      "obj_key": "SEWAGE",
+      "obj_id": 78,
+      "description": "Sewage floatables, tampon applicator",
+      "dw_slope": 0.0179,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.031,
+      "cwr_slope": 0.0016,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.028999999999999998,
+      "cwl_slope": -0.0016,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.028999999999999998,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.79,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 3.1,
+        "CWRSLOPE_pct": 0.16,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 2.9,
+        "CWLSLOPE_pct": -0.16,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 2.9
+      }
+    },
+    "MED-WASTE-1": {
+      "obj_key": "MED-WASTE-1",
+      "obj_id": 79,
+      "description": "Medical waste (mean values)",
+      "dw_slope": 0.0275,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.12,
+      "cwr_slope": 0.005,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.094,
+      "cwl_slope": -0.005,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.094,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.75,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 12.0,
+        "CWRSLOPE_pct": 0.5,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 9.4,
+        "CWLSLOPE_pct": -0.5,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 9.4
+      }
+    },
+    "MED-WASTE-2": {
+      "obj_key": "MED-WASTE-2",
+      "obj_id": 80,
+      "description": ">Medical waste, vials",
+      "dw_slope": 0.0364,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.12,
+      "cwr_slope": 0.0067,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.094,
+      "cwl_slope": -0.0067,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.094,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 3.64,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 12.0,
+        "CWRSLOPE_pct": 0.67,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 9.4,
+        "CWLSLOPE_pct": -0.67,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 9.4
+      }
+    },
+    "MED-WASTE-3": {
+      "obj_key": "MED-WASTE-3",
+      "obj_id": 81,
+      "description": ">>Medical waste, vials, large",
+      "dw_slope": 0.0434,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.031,
+      "cwr_slope": 0.0074,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.028999999999999998,
+      "cwl_slope": -0.0074,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.028999999999999998,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 4.34,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 3.1,
+        "CWRSLOPE_pct": 0.74,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 2.9,
+        "CWLSLOPE_pct": -0.74,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 2.9
+      }
+    },
+    "MED-WASTE-4": {
+      "obj_key": "MED-WASTE-4",
+      "obj_id": 82,
+      "description": ">>Medical waste, vials, small",
+      "dw_slope": 0.029500000000000002,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.054000000000000006,
+      "cwr_slope": 0.0054,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.045,
+      "cwl_slope": -0.0054,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.045,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 2.95,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 5.4,
+        "CWRSLOPE_pct": 0.54,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 4.5,
+        "CWLSLOPE_pct": -0.54,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 4.5
+      }
+    },
+    "MED-WASTE-5": {
+      "obj_key": "MED-WASTE-5",
+      "obj_id": 83,
+      "description": ">Medical waste, syringes",
+      "dw_slope": 0.0179,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.12,
+      "cwr_slope": 0.0016,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.094,
+      "cwl_slope": -0.0016,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.094,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.79,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 12.0,
+        "CWRSLOPE_pct": 0.16,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 9.4,
+        "CWLSLOPE_pct": -0.16,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 9.4
+      }
+    },
+    "MED-WASTE-6": {
+      "obj_key": "MED-WASTE-6",
+      "obj_id": 84,
+      "description": ">>Medical waste, syringes, large",
+      "dw_slope": 0.0179,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.031,
+      "cwr_slope": 0.0016,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.028999999999999998,
+      "cwl_slope": -0.0016,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.028999999999999998,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.79,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 3.1,
+        "CWRSLOPE_pct": 0.16,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 2.9,
+        "CWLSLOPE_pct": -0.16,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 2.9
+      }
+    },
+    "MED-WASTE-7": {
+      "obj_key": "MED-WASTE-7",
+      "obj_id": 85,
+      "description": ">>Medical waste, syringes, small",
+      "dw_slope": 0.0179,
+      "dw_offset_mps": 0.0,
+      "dw_std_mps": 0.024,
+      "cwr_slope": 0.0016,
+      "cwr_offset_mps": 0.0,
+      "cwr_std_mps": 0.023,
+      "cwl_slope": -0.0016,
+      "cwl_offset_mps": 0.0,
+      "cwl_std_mps": 0.023,
+      "units": {
+        "slope": "1",
+        "offset": "m/s",
+        "std": "m/s"
+      },
+      "raw_objectprop": {
+        "DWSLOPE_pct": 1.79,
+        "DWOFFSET_cm_s": 0.0,
+        "DWSTD_cm_s": 2.4,
+        "CWRSLOPE_pct": 0.16,
+        "CWROFFSET_cm_s": 0.0,
+        "CWRSTD_cm_s": 2.3,
+        "CWLSLOPE_pct": -0.16,
+        "CWLOFFSET_cm_s": 0.0,
+        "CWLSTD_cm_s": 2.3
+      }
+    }
+  }
+}

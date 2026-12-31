@@ -1,0 +1,73 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b1220;
+  --panel: #111b2e;
+  --border: #24324a;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; height: 100%; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-size: 13px; }
+
+.app-shell { display: flex; flex-direction: column; height: 100vh; }
+.topbar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 8px 14px; background: #0f172a; border-bottom: 1px solid var(--border);
+  gap: 10px; flex-wrap: nowrap;
+}
+.brand { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.brand-dot { width: 10px; height: 10px; border-radius: 50%; background: #22d3ee; box-shadow: 0 0 8px #22d3ee; }
+.subtitle { color: var(--muted); font-size: 12px; }
+.badges { display: flex; align-items: center; gap: 6px; }
+.badge { padding: 3px 8px; border-radius: 4px; font-size: 11px; font-weight: 700; letter-spacing: 0.03em; }
+.badge.mode-virtual { background: #1d4ed8; color: #dbeafe; }
+.badge.mode-replay { background: #6d28d9; color: #ede9fe; }
+.badge.mode-hil { background: #b45309; color: #fef3c7; }
+.badge.mode-real { background: #047857; color: #d1fae5; }
+.badge.source { background: #1e293b; border: 1px solid #334155; color: #bae6fd; }
+.badge.stale { background: #991b1b; color: #fee2e2; }
+
+.tab-btn {
+  background: transparent; color: var(--muted); border: 1px solid var(--border);
+  border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 12px;
+}
+.tab-btn.active { background: #1e3a5f; color: #f8fafc; border-color: var(--accent); }
+
+.banner-err { background: #7f1d1d; color: #fee2e2; padding: 6px 14px; font-size: 12px; }
+
+.grid-main { flex: 1; display: grid; grid-template-columns: 1fr 420px; min-height: 0; }
+.map-pane { position: relative; display: flex; flex-direction: column; min-height: 0; }
+.sar-map { flex: 1; background: #091526; min-height: 400px; }
+.map-controls {
+  display: flex; align-items: center; gap: 16px; padding: 8px 14px;
+  background: #0f172a; border-top: 1px solid var(--border); font-size: 12px;
+}
+.map-controls label { display: flex; align-items: center; gap: 8px; }
+.map-controls input[type="range"] { width: 120px; }
+.area-chip { margin-left: auto; background: #1e293b; border: 1px solid #38bdf8; color: #bae6fd; padding: 2px 8px; border-radius: 99px; }
+
+.side-pane { overflow-y: auto; padding: 10px; display: flex; flex-direction: column; gap: 10px; border-left: 1px solid var(--border); }
+.card { background: var(--panel); border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; }
+.card h3, .card h2 { margin: 0 0 8px 0; font-size: 13px; color: #f1f5f9; }
+.kv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.kv-grid .k { display: block; color: var(--muted); font-size: 11px; }
+.kv-grid .v { display: block; color: #f8fafc; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+.svg-chart { width: 100%; height: auto; display: block; }
+.chart-caption { color: var(--muted); font-size: 11px; margin: 4px 0 2px; }
+.empty-panel, .muted { color: var(--muted); font-size: 12px; }
+
+.alert-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; max-height: 150px; overflow-y: auto; }
+.alert-item { display: grid; grid-template-columns: 74px 1fr auto; gap: 6px; align-items: center; font-size: 11px; padding: 4px 6px; border-radius: 4px; background: #0f172a; }
+.alert-item .lvl { font-weight: 700; }
+.lvl-detected .lvl { color: #fbbf24; }
+.lvl-located .lvl { color: #a78bfa; }
+.lvl-tracked .lvl { color: #34d399; }
+.ack { color: var(--muted); }
+
+.honesty-page { flex: 1; padding: 18px; max-width: 980px; margin: 0 auto; width: 100%; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; }
+.honesty-table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+.honesty-table th, .honesty-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+.honesty-table th { color: var(--muted); font-size: 11px; text-transform: uppercase; }

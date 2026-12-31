@@ -1,0 +1,5 @@
+# copy to config/local.yaml (git-ignored)
+api_key: change-me
+node:
+  beacon_port: /dev/ttyUSB0
+  receiver_port: /dev/ttyUSB1
