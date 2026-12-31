@@ -453,12 +453,16 @@ def build_html() -> str:
       <span class="badge b-vir">EKF + 500-Particle Leeway</span>
       <span class="badge b-sim">No ML · No 406 MHz</span>
     </div>
+    <div style="margin-top:16px;font-size:12.5px;color:#90A4BF;">
+      <strong style="color:#CBD5E1;">GitHub Repo:</strong>&nbsp;
+      <a href="https://github.com/devaram0618-beep/seabeacon-leo" style="color:#22D3EE;font-family:Consolas,monospace;text-decoration:underline;">https://github.com/devaram0618-beep/seabeacon-leo</a>
+    </div>
   </div>
 
   <div style="display:grid;grid-template-columns:1.2fr 1fr 1fr 1.1fr;gap:14px;border-top:1px solid #1E3558;padding-top:16px;">
     <div>
       <div style="font-size:10px;color:#6E85A3;text-transform:uppercase;letter-spacing:0.08em;">Team</div>
-      <div style="font-size:17px;font-weight:800;color:#F8FAFC;margin-top:2px;">TESTBECHERS</div>
+      <div style="font-size:17px;font-weight:800;color:#F8FAFC;margin-top:2px;">TESTBENCHERS</div>
       <div style="font-size:11px;color:#90A4BF;">3/5 Registered · Inter-disciplinary</div>
     </div>
     <div>

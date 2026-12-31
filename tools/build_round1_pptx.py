@@ -152,10 +152,21 @@ def build_pptx() -> None:
         size=21, color=BLUE,
     )
     _text(s, 0.55, 4.45, 9.5, 0.4, "ESP32 + Ra-02 (433.92 MHz LoRa)  ·  Blind LM Doppler Solver  ·  EKF + 500-Particle Leeway  ·  No ML · No 406 MHz", size=12, color=AMBER, bold=True)
+    repo_tb = s.shapes.add_textbox(Inches(0.55), Inches(4.92), Inches(8.8), Inches(0.38))
+    rtf = repo_tb.text_frame
+    rtf.margin_left = rtf.margin_right = Inches(0.05)
+    rp = rtf.paragraphs[0]
+    r1 = rp.add_run()
+    r1.text = "GitHub Repo:  "
+    r1.font.name = "Segoe UI"; r1.font.size = Pt(11.5); r1.font.color.rgb = MUTED; r1.font.bold = True
+    r2 = rp.add_run()
+    r2.text = "https://github.com/devaram0618-beep/seabeacon-leo"
+    r2.font.name = "Consolas"; r2.font.size = Pt(11.5); r2.font.color.rgb = CYAN; r2.font.underline = True
+    r2.hyperlink.address = "https://github.com/devaram0618-beep/seabeacon-leo"
     sep = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(0.55), Inches(5.65), Inches(12.23), Inches(0.02))
     sep.fill.solid(); sep.fill.fore_color.rgb = BORDER; sep.line.fill.background()
     for i, (k, v, sub, col) in enumerate([
-        ("TEAM", "TESTBECHERS", "3/5 Registered · Inter-disciplinary", WHITE),
+        ("TEAM", "TESTBENCHERS", "3/5 Registered · Inter-disciplinary", WHITE),
         ("DOMAIN & TRACK", "Space Tech · PS-03", "LEO Maritime SAR", CYAN),
         ("EXTENDED DEADLINE", "03 Jan 2027", "R2: 18–24 Jan · Final: 20 Feb", AMBER),
         ("STATUS TODAY", "Software Complete", "36/36 pytest · HW pending", GREEN),
