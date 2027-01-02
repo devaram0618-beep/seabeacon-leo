@@ -1,6 +1,7 @@
 # SeaBeacon-LEO — Round 1 Abstract (Ready to Submit)
 
-> **HONESTY NOTICE (Extended Deadline: 03 Jan 2027, 11:59 PM IST · Team: `TESTBECHERS` · Domain: `Space Tech`):** No hardware has arrived or been measured yet. Every quantitative figure below carries its explicit label (`SIMULATED`, `VIRTUAL`, or `TARGET`). Do **not** remove these labels or insert unmeasured claims.
+> **HONESTY NOTICE (Extended Deadline: 03 Jan 2027, 11:59 PM IST · Team: `TESTBENCHERS` (5/5 Registered) · Domain: `Space Tech`):** No hardware has arrived or been measured yet. Every quantitative figure below carries its explicit label (`SIMULATED`, `VIRTUAL`, or `TARGET`). Do **not** remove these labels or insert unmeasured claims.
+> **GitHub Repository:** https://github.com/devaram0618-beep/seabeacon-leo
 > **Submission Decks Ready:**
 > - [SeaBeacon-LEO_Round1_Abstract_TESTBECHERS.pdf](SeaBeacon-LEO_Round1_Abstract_TESTBECHERS.pdf) (12-slide 16:9 PDF)
 > - [SeaBeacon-LEO_Round1_Abstract_TESTBECHERS.pptx](SeaBeacon-LEO_Round1_Abstract_TESTBECHERS.pptx) (12-slide 16:9 editable PPTX)

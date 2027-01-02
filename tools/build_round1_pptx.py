@@ -152,21 +152,22 @@ def build_pptx() -> None:
         size=21, color=BLUE,
     )
     _text(s, 0.55, 4.45, 9.5, 0.4, "ESP32 + Ra-02 (433.92 MHz LoRa)  ·  Blind LM Doppler Solver  ·  EKF + 500-Particle Leeway  ·  No ML · No 406 MHz", size=12, color=AMBER, bold=True)
-    repo_tb = s.shapes.add_textbox(Inches(0.55), Inches(4.92), Inches(8.8), Inches(0.38))
+    _box(s, 0.55, 4.92, 6.75, 0.48, fill_rgb=RGBColor(0x0F, 0x23, 0x40), line_rgb=CYAN)
+    repo_tb = s.shapes.add_textbox(Inches(0.68), Inches(4.99), Inches(6.50), Inches(0.34))
     rtf = repo_tb.text_frame
-    rtf.margin_left = rtf.margin_right = Inches(0.05)
+    rtf.margin_left = rtf.margin_right = Inches(0.04)
     rp = rtf.paragraphs[0]
     r1 = rp.add_run()
-    r1.text = "GitHub Repo:  "
-    r1.font.name = "Segoe UI"; r1.font.size = Pt(11.5); r1.font.color.rgb = MUTED; r1.font.bold = True
+    r1.text = "GITHUB REPO:  "
+    r1.font.name = "Segoe UI"; r1.font.size = Pt(10.5); r1.font.color.rgb = CYAN; r1.font.bold = True
     r2 = rp.add_run()
     r2.text = "https://github.com/devaram0618-beep/seabeacon-leo"
-    r2.font.name = "Consolas"; r2.font.size = Pt(11.5); r2.font.color.rgb = CYAN; r2.font.underline = True
+    r2.font.name = "Consolas"; r2.font.size = Pt(11.0); r2.font.color.rgb = WHITE; r2.font.bold = True; r2.font.underline = True
     r2.hyperlink.address = "https://github.com/devaram0618-beep/seabeacon-leo"
     sep = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(0.55), Inches(5.65), Inches(12.23), Inches(0.02))
     sep.fill.solid(); sep.fill.fore_color.rgb = BORDER; sep.line.fill.background()
     for i, (k, v, sub, col) in enumerate([
-        ("TEAM", "TESTBENCHERS", "3/5 Registered · Inter-disciplinary", WHITE),
+        ("TEAM", "TESTBENCHERS", "5/5 Registered · Inter-disciplinary", WHITE),
         ("DOMAIN & TRACK", "Space Tech · PS-03", "LEO Maritime SAR", CYAN),
         ("EXTENDED DEADLINE", "03 Jan 2027", "R2: 18–24 Jan · Final: 20 Feb", AMBER),
         ("STATUS TODAY", "Software Complete", "36/36 pytest · HW pending", GREEN),
@@ -389,6 +390,7 @@ def build_pptx() -> None:
         "M3–M18 complete: hub, obs, SGP4, blind solver, HIL/virtual, drift/EKF/ensemble, API/SQLite/WS, alerts, CLI, evaluator, bench tools.",
         "Offline React+Leaflet dashboard built (zero CDN, Natural Earth 50m).",
         "ruff clean (0 errors) · pytest 36/36 passed · REPLAY bit-identical.",
+        "Repo: https://github.com/devaram0618-beep/seabeacon-leo",
     ], size=10.2)
     _box(s, 6.78, 1.25, 6.0, 2.35, line_rgb=AMBER)
     _text(s, 6.95, 1.38, 5.6, 0.30, "PENDING PHYSICAL HARDWARE [MEASURE-ME]", size=11, color=AMBER, bold=True)
@@ -444,7 +446,7 @@ def build_pptx() -> None:
     _box(s, 7.08, 4.80, 5.70, 1.80, line_rgb=VIOLET)
     _text(s, 7.25, 4.95, 5.35, 0.30, "Team TESTBECHERS · Scope Cut Order", size=12, color=VIOLET, bold=True)
     _bullets(s, 7.22, 5.32, 5.4, 1.20, [
-        "3/5 members registered on Unstop (HW/FW · RF/Est · Drift/UI).",
+        "5/5 members registered on Unstop (HW/FW · RF/Est · Drift/UI).",
         "Cut order: live weather (cache) → TXACK → UI polish.",
         "Never cut the blind Doppler fix.",
     ], size=10.2)
@@ -474,7 +476,8 @@ def build_pptx() -> None:
     _text(s, 0.72, 5.87, 11.9, 0.95,
           "References:  [1] Pragyan / Ingenium'27 PS-03 (VyomIC / AeroDome)  ·  [2] Gazette of India G.S.R. 347(E), 9 May 2022  ·  [3] Cospas-Sarsat LEOSAR & Argos classes  ·  "
           "[4] Kassas et al., LEO SoOP (NAVIGATION 72(2))  ·  [5] Breivik & Allen 2008 / USCG Allen 2005 via OpenDrift OBJECTPROP.DAT (GPL-2.0)  ·  "
-          "[6] Open-Meteo (CC BY 4.0) · Natural Earth 50m · NOAA 20 TLE (NORAD 43013)  ·  [7] Semtech SX1278 datasheet · RadioLib · sgp4 (Vallado 2006).",
+          "[6] Open-Meteo (CC BY 4.0) · Natural Earth 50m · NOAA 20 TLE (NORAD 43013)  ·  [7] Semtech SX1278 datasheet · RadioLib · sgp4 (Vallado 2006)  ·  "
+          "[8] Source Repository: https://github.com/devaram0618-beep/seabeacon-leo",
           size=9.2, color=MUTED)
 
     PPTX_OUT.parent.mkdir(parents=True, exist_ok=True)

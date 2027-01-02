@@ -453,9 +453,9 @@ def build_html() -> str:
       <span class="badge b-vir">EKF + 500-Particle Leeway</span>
       <span class="badge b-sim">No ML · No 406 MHz</span>
     </div>
-    <div style="margin-top:16px;font-size:12.5px;color:#90A4BF;">
-      <strong style="color:#CBD5E1;">GitHub Repo:</strong>&nbsp;
-      <a href="https://github.com/devaram0618-beep/seabeacon-leo" style="color:#22D3EE;font-family:Consolas,monospace;text-decoration:underline;">https://github.com/devaram0618-beep/seabeacon-leo</a>
+    <div style="margin-top:18px;display:inline-flex;align-items:center;gap:10px;background:rgba(15,35,64,0.92);border:1.5px solid #22D3EE;border-radius:8px;padding:7px 14px;">
+      <span style="font-size:10px;font-weight:800;letter-spacing:0.08em;color:#083344;background:#22D3EE;padding:2px 7px;border-radius:4px;">GITHUB REPO</span>
+      <a href="https://github.com/devaram0618-beep/seabeacon-leo" style="color:#E0F2FE;font-family:Consolas,monospace;font-size:13px;font-weight:700;text-decoration:underline;">https://github.com/devaram0618-beep/seabeacon-leo</a>
     </div>
   </div>
 
@@ -463,7 +463,7 @@ def build_html() -> str:
     <div>
       <div style="font-size:10px;color:#6E85A3;text-transform:uppercase;letter-spacing:0.08em;">Team</div>
       <div style="font-size:17px;font-weight:800;color:#F8FAFC;margin-top:2px;">TESTBENCHERS</div>
-      <div style="font-size:11px;color:#90A4BF;">3/5 Registered · Inter-disciplinary</div>
+      <div style="font-size:11px;color:#90A4BF;">5/5 Registered · Inter-disciplinary</div>
     </div>
     <div>
       <div style="font-size:10px;color:#6E85A3;text-transform:uppercase;letter-spacing:0.08em;">Domain &amp; Track</div>
@@ -904,6 +904,7 @@ def build_html() -> str:
         <li><strong>Offline React + Leaflet dashboard</strong> built (<code>web/dist</code>, zero CDN, Natural Earth 50m coastline, Honesty &amp; Spec tab, A/B toggle, lead slider).</li>
         <li><strong>Quality verified:</strong> <code>ruff check</code> <strong>0 errors</strong> · <code>pytest</code> <strong>36/36 passed</strong> (incl. 1,000 frame vectors, AST blindness, 100-seed EKF NEES, API contracts, unplug/replug reconnect).</li>
         <li><strong>REPLAY equivalence:</strong> <code>demo_replay_seed42</code> matched <code>demo_virtual_seed42</code> to 15 significant digits (854.789 m).</li>
+        <li><strong>Source code:</strong> <a href="https://github.com/devaram0618-beep/seabeacon-leo" style="color:#22D3EE;font-family:Consolas,monospace;font-size:10.5px;text-decoration:underline;">github.com/devaram0618-beep/seabeacon-leo</a></li>
       </ul>
     </div>
     <div class="card" style="border-top:3px solid #F59E0B;">
@@ -980,7 +981,7 @@ def build_html() -> str:
       <div class="card" style="border-left:3px solid #A78BFA;">
         <h3>Team TESTBECHERS · Scope Tiering</h3>
         <ul class="tight">
-          <li><strong>Roles:</strong> (1) HW/Firmware (M1–M2, T1–T4) · (2) RF/Estimation (M3–M5, M7) · (3) Drift/Eval &amp; Integration (M8–M17, UI, Demo). <em>(3/5 registered on Unstop.)</em></li>
+          <li><strong>Roles:</strong> (1) HW/Firmware (M1–M2, T1–T4) · (2) RF/Estimation (M3–M5, M7) · (3) Drift/Eval &amp; Integration (M8–M17, UI, Demo). <em>(5/5 registered on Unstop.)</em></li>
           <li><strong>Cut order:</strong> Live weather (cache) → TXACK → UI polish. <strong>Never cut the blind Doppler fix.</strong></li>
         </ul>
       </div>
@@ -1046,7 +1047,8 @@ def build_html() -> str:
       [4] Kassas et al., LEO signals-of-opportunity navigation (<em>NAVIGATION</em> 72(2)). &nbsp;
       [5] Breivik &amp; Allen (2008); Breivik et al. (2012); USCG R&amp;D Center (Allen 2005, Allen &amp; Plourde 1999) via OpenDrift <code>OBJECTPROP.DAT</code> (GPL-2.0). &nbsp;
       [6] Open-Meteo Forecast &amp; Marine APIs (CC BY 4.0) · Natural Earth 50m land (public domain) · NOAA 20 TLE (NORAD 43013, 2026-12-30). &nbsp;
-      [7] Semtech SX1278 datasheet (RegFrf/FEI formulas to re-verify against revision in use); RadioLib; TinyGPSPlus; <code>sgp4</code> (Vallado et al. 2006).
+      [7] Semtech SX1278 datasheet (RegFrf/FEI formulas to re-verify against revision in use); RadioLib; TinyGPSPlus; <code>sgp4</code> (Vallado et al. 2006). &nbsp;
+      <strong>[8] Project Repository:</strong> <a href="https://github.com/devaram0618-beep/seabeacon-leo" style="color:#22D3EE;font-family:Consolas,monospace;text-decoration:underline;">https://github.com/devaram0618-beep/seabeacon-leo</a>
     </p>
   </div>
 

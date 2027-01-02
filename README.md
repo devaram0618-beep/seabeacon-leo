@@ -1,5 +1,7 @@
 # SeaBeacon-LEO
 
+**GitHub Repository:** https://github.com/devaram0618-beep/seabeacon-leo
+
 Pragyan / Ingenium'27 — **PS-03: LEO Satellite-Based Maritime Search and Rescue System**.
 
 A bench-scale search-and-rescue chain: an ESP32 + Ra-02 (SX1278) beacon at **433.92 MHz** that doubles as a hardware-in-the-loop (HIL) Doppler emulator, a receiver node reporting SX1278 FEI / RSSI / SNR / payload over USB serial, a **BLIND** Levenberg-Marquardt Doppler solver (returning A/B mirror candidates and full anisotropic 2×2 covariance), an EKF tracker with velocity bias state, a published-coefficient leeway ensemble producing 50/90/95% search-area polygons, an alert layer, FastAPI + SQLite + WebSocket server, and an offline React + Leaflet operations dashboard.
