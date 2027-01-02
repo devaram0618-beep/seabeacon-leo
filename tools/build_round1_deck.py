@@ -1,5 +1,5 @@
 """Build the publication-grade 12-slide widescreen 16:9 Round 1 PDF deck
-via HTML/CSS/SVG + headless Chrome/Edge for Team TESTBECHERS (Ingenium PRAGYAN'27, PS-03).
+via HTML/CSS/SVG + headless Chrome/Edge for Team TESTBENCHERS (Ingenium PRAGYAN'27, PS-03).
 
 All quantitative values are loaded directly from repo artifacts — zero fabricated hardware claims.
 """
@@ -12,7 +12,7 @@ import subprocess
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "docs" / "round1_assets"
 HTML_OUT = ASSETS / "round1_deck.html"
-PDF_OUT = ROOT / "docs" / "SeaBeacon-LEO_Round1_Abstract_TESTBECHERS.pdf"
+PDF_OUT = ROOT / "docs" / "SeaBeacon-LEO_Round1_Abstract_TESTBENCHERS.pdf"
 
 
 def _load_metrics() -> dict:
@@ -251,7 +251,7 @@ def _frame_svg() -> str:
         parts.append(f'<text x="{x + w/2:.1f}" y="55" fill="{col}" font-size="9" font-weight="700" text-anchor="middle">{sz}</text>')
         rng_lbl = f"{start}" if ln == 1 else f"{start}–{start+ln-1}"
         parts.append(f'<text x="{x + w/2:.1f}" y="14" fill="#94A3B8" font-size="8.6" text-anchor="middle" font-family="Consolas,monospace">B{rng_lbl}</text>')
-    parts.append('<text x="580" y="80" fill="#94A3B8" font-size="9.5" text-anchor="middle">22 bytes total (big-endian) · CRC-16/CCITT-FALSE (0x1021, init 0xFFFF) · Python &amp; C++ verified across 1,000 test vectors · GNSS_OK=0 zeroes lat, lon &amp; status (hAcc packed in status B17–18)</text>')
+    parts.append('<text x="580" y="80" fill="#94A3B8" font-size="9.5" text-anchor="middle">22 bytes total (big-endian) · CRC-16/CCITT-FALSE (0x1021, init 0xFFFF) · Python &amp; C++ verified across 1,000 test vectors · GNSS_OK=0 zeroes lat, lon &amp; hAcc (in status B17–18; flags B0 kept)</text>')
     parts.append("</svg>")
     return "\n".join(parts)
 
@@ -263,7 +263,7 @@ def _timeline_svg() -> str:
   <line x1="60" y1="54" x2="220" y2="54" stroke="#10B981" stroke-width="5" stroke-linecap="round"/>
   <!-- Milestone nodes -->
   <circle cx="110" cy="54" r="10" fill="#10B981" stroke="#ECFDF5" stroke-width="2"/>
-  <text x="110" y="29" fill="#6EE7B7" font-size="10.5" font-weight="700" text-anchor="middle">NOW · 31 Dec</text>
+  <text x="110" y="29" fill="#6EE7B7" font-size="10.5" font-weight="700" text-anchor="middle">NOW · 02 Jan</text>
   <text x="110" y="82" fill="#E2E8F0" font-size="9.5" font-weight="700" text-anchor="middle">Software Done</text>
   <text x="110" y="96" fill="#94A3B8" font-size="8.6" text-anchor="middle">M3–M18 · 36/36 tests</text>
 
@@ -275,7 +275,7 @@ def _timeline_svg() -> str:
   <circle cx="530" cy="54" r="10" fill="#F59E0B" stroke="#FEF3C7" stroke-width="2"/>
   <text x="530" y="29" fill="#FDE68A" font-size="10.5" font-weight="700" text-anchor="middle">04–10 Jan (est.)</text>
   <text x="530" y="82" fill="#E2E8F0" font-size="9.5" font-weight="700" text-anchor="middle">H1 · Week-1 Gate</text>
-  <text x="530" y="96" fill="#94A3B8" font-size="8.6" text-anchor="middle">Flash · T1–T4 · SDR CW</text>
+  <text x="530" y="96" fill="#94A3B8" font-size="8.6" text-anchor="middle">Flash · T1–T4b · SDR CW</text>
 
   <circle cx="760" cy="54" r="10" fill="#38BDF8" stroke="#E0F2FE" stroke-width="2"/>
   <text x="760" y="29" fill="#7DD3FC" font-size="10.5" font-weight="700" text-anchor="middle">18–24 Jan 2027</text>
@@ -306,7 +306,7 @@ def build_html() -> str:
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<title>SeaBeacon-LEO — Round 1 Abstract — TESTBECHERS</title>
+<title>SeaBeacon-LEO — Round 1 Abstract — TESTBENCHERS</title>
 <style>
   @page {{ size: 13.333in 7.5in; margin: 0; }}
   * {{ box-sizing: border-box; }}
@@ -526,7 +526,7 @@ def build_html() -> str:
   <div class="card" style="background:#0B1E36;border-color:#2A4B77;">
     <h3 style="color:#6EE7B7;margin-bottom:8px;">How SeaBeacon-LEO Addresses Every PS-03 Requirement</h3>
     <table class="clean">
-      <thead><tr><th>PS-03 Deliverable</th><th>SeaBeacon-LEO Implementation</th><th>Status (31 Dec 2026)</th></tr></thead>
+      <thead><tr><th>PS-03 Deliverable</th><th>SeaBeacon-LEO Implementation</th><th>Status (02 Jan 2027)</th></tr></thead>
       <tbody>
         <tr><td>Low-cost distress beacon</td><td>ESP32 + Ra-02 (433 MHz) + NEO-6M + SOS btn (~₹1.2k–1.6k core beacon; ~₹2.15k–3.4k total system)</td><td><span class="badge b-asm">HW Pending · FW Hardened</span></td></tr>
         <tr><td>Ground payload replica</td><td>ESP32 + Ra-02 FEI receiver + borrowed RTL-SDR CW carrier/drift monitor (when available)</td><td><span class="badge b-vir">Host SW Done</span></td></tr>
@@ -537,7 +537,7 @@ def build_html() -> str:
     </table>
   </div>
 
-  <div class="footer"><span>SeaBeacon-LEO · Team TESTBECHERS · Ingenium PRAGYAN'27</span><span>Slide 2 / 12 · Labels: PUB=Published, VIR=Virtual, ASM=Assumption</span></div>
+  <div class="footer"><span>SeaBeacon-LEO · Team TESTBENCHERS · Ingenium PRAGYAN'27</span><span>Slide 2 / 12 · Labels: PUB=Published, VIR=Virtual, ASM=Assumption</span></div>
 </section>
 
 <!-- ==================== SLIDE 3: HONEST SCOPE ==================== -->
@@ -619,7 +619,7 @@ def build_html() -> str:
     </div>
   </div>
 
-  <div class="footer"><span>SeaBeacon-LEO · Team TESTBECHERS · Ingenium PRAGYAN'27</span><span>Slide 3 / 12 · Strict label convention enforced in code, UI &amp; reports</span></div>
+  <div class="footer"><span>SeaBeacon-LEO · Team TESTBENCHERS · Ingenium PRAGYAN'27</span><span>Slide 3 / 12 · Strict label convention enforced in code, UI &amp; reports</span></div>
 </section>
 
 <!-- ==================== SLIDE 4: ARCHITECTURE ==================== -->
@@ -652,7 +652,7 @@ def build_html() -> str:
     </div>
   </div>
 
-  <div class="footer"><span>SeaBeacon-LEO · Team TESTBECHERS · Ingenium PRAGYAN'27</span><span>Slide 4 / 12 · Independent RTL-SDR verifies carrier/drift outside live positioning path</span></div>
+  <div class="footer"><span>SeaBeacon-LEO · Team TESTBENCHERS · Ingenium PRAGYAN'27</span><span>Slide 4 / 12 · Independent RTL-SDR verifies carrier/drift outside live positioning path</span></div>
 </section>
 
 <!-- ==================== SLIDE 5: HARDWARE STACK ==================== -->
@@ -708,7 +708,7 @@ def build_html() -> str:
     </div>
   </div>
 
-  <div class="footer"><span>SeaBeacon-LEO · Team TESTBECHERS · Ingenium PRAGYAN'27</span><span>Slide 5 / 12 · Hardware arrival assumed ~4 Jan 2027 · Prices are friend/planning estimates</span></div>
+  <div class="footer"><span>SeaBeacon-LEO · Team TESTBENCHERS · Ingenium PRAGYAN'27</span><span>Slide 5 / 12 · Hardware arrival assumed ~4 Jan 2027 · Prices are friend/planning estimates</span></div>
 </section>
 
 <!-- ==================== SLIDE 6: RF PROTOCOL & 61 HZ MITIGATION ==================== -->
@@ -758,7 +758,7 @@ def build_html() -> str:
     </div>
   </div>
 
-  <div class="footer"><span>SeaBeacon-LEO · Team TESTBECHERS · Ingenium PRAGYAN'27</span><span>Slide 6 / 12 · Final SF chosen after Week-1 Test T2 (FEI noise vs airtime)</span></div>
+  <div class="footer"><span>SeaBeacon-LEO · Team TESTBENCHERS · Ingenium PRAGYAN'27</span><span>Slide 6 / 12 · Final SF chosen after Week-1 Test T2 (FEI noise vs airtime)</span></div>
 </section>
 
 <!-- ==================== SLIDE 7: BLIND DOPPLER SOLVER ==================== -->
@@ -806,7 +806,7 @@ def build_html() -> str:
     <div class="kpi" style="border-left-color:#10B981;"><div class="num">{mgd['doppler_rms_m']/1000:.2f} km</div><div class="lbl">GNSS-denied blind pass (0 GNSS, seed 99) [VIRTUAL]</div></div>
   </div>
 
-  <div class="footer"><span>SeaBeacon-LEO · Team TESTBECHERS · Ingenium PRAGYAN'27</span><span>Slide 7 / 12 · Train-midpoint timing fix reduced error from 2,655 m → 855 m (NEES 89.5 → 6.24)</span></div>
+  <div class="footer"><span>SeaBeacon-LEO · Team TESTBENCHERS · Ingenium PRAGYAN'27</span><span>Slide 7 / 12 · Train-midpoint timing fix reduced error from 2,655 m → 855 m (NEES 89.5 → 6.24)</span></div>
 </section>
 
 <!-- ==================== SLIDE 8: DOPPLER BENCHMARKS ==================== -->
@@ -844,7 +844,7 @@ def build_html() -> str:
     <strong>Anisotropic Covariance Calibration Plan (Spec §15):</strong> Uninflated LM covariances can under-cover at extreme geometries (69–75% in sim). After ≥20 real-time 12-min HIL passes, <code>seabeacon calibrate</code> computes <code>ε = eᵀ C⁻¹ e</code> and proposes <code>c_ls = max(1, mean(ε)/2)</code> (never overwrites config automatically).
   </div>
 
-  <div class="footer"><span>SeaBeacon-LEO · Team TESTBECHERS · Ingenium PRAGYAN'27</span><span>Slide 8 / 12 · All benchmarks reproduced within 30% by production M7 unit tests</span></div>
+  <div class="footer"><span>SeaBeacon-LEO · Team TESTBENCHERS · Ingenium PRAGYAN'27</span><span>Slide 8 / 12 · All benchmarks reproduced within 30% by production M7 unit tests</span></div>
 </section>
 
 <!-- ==================== SLIDE 9: EKF & SEARCH AREA ==================== -->
@@ -883,7 +883,7 @@ def build_html() -> str:
     </div>
   </div>
 
-  <div class="footer"><span>SeaBeacon-LEO · Team TESTBECHERS · Ingenium PRAGYAN'27</span><span>Slide 9 / 12 · Weather attribution: Open-Meteo.com (CC BY 4.0) when online · Zero invented leeway values</span></div>
+  <div class="footer"><span>SeaBeacon-LEO · Team TESTBENCHERS · Ingenium PRAGYAN'27</span><span>Slide 9 / 12 · Weather attribution: Open-Meteo.com (CC BY 4.0) when online · Zero invented leeway values</span></div>
 </section>
 
 <!-- ==================== SLIDE 10: STATUS & WEEK-1 GATE ==================== -->
@@ -937,7 +937,7 @@ def build_html() -> str:
     <strong>Explicit Go / Fallback Decision Rule:</strong> &nbsp;Total freq error <strong>≤ 20 Hz</strong> → keep FEI receiver &nbsp;|&nbsp; <strong>20–50 Hz</strong> → keep FEI, report larger covariance (2–5 km sim class) &nbsp;|&nbsp; <strong>&gt; 50 Hz</strong> → switch to FSK burst + RTL-SDR decision-directed estimator or restate claims.
   </div>
 
-  <div class="footer"><span>SeaBeacon-LEO · Team TESTBECHERS · Ingenium PRAGYAN'27</span><span>Slide 10 / 12 · Hardware gate prevents committing to unverified accuracy claims</span></div>
+  <div class="footer"><span>SeaBeacon-LEO · Team TESTBENCHERS · Ingenium PRAGYAN'27</span><span>Slide 10 / 12 · Hardware gate prevents committing to unverified accuracy claims</span></div>
 </section>
 
 <!-- ==================== SLIDE 11: COST, POWER, SCHEDULE, TEAM ==================== -->
@@ -979,16 +979,16 @@ def build_html() -> str:
         </ul>
       </div>
       <div class="card" style="border-left:3px solid #A78BFA;">
-        <h3>Team TESTBECHERS · Scope Tiering</h3>
+        <h3>Team TESTBENCHERS · Scope Tiering</h3>
         <ul class="tight">
-          <li><strong>Roles:</strong> (1) HW/Firmware (M1–M2, T1–T4) · (2) RF/Estimation (M3–M5, M7) · (3) Drift/Eval &amp; Integration (M8–M17, UI, Demo). <em>(5/5 registered on Unstop.)</em></li>
+          <li><strong>Roles:</strong> (1) HW/Firmware (M1–M2, T1–T4b) · (2) RF/Estimation (M3–M5, M7) · (3) Drift/Eval &amp; Integration (M8–M17, UI, Demo). <em>(5/5 registered on Unstop.)</em></li>
           <li><strong>Cut order:</strong> Live weather (cache) → TXACK → UI polish. <strong>Never cut the blind Doppler fix.</strong></li>
         </ul>
       </div>
     </div>
   </div>
 
-  <div class="footer"><span>SeaBeacon-LEO · Team TESTBECHERS · Ingenium PRAGYAN'27</span><span>Slide 11 / 12 · Dates match extended Unstop timeline (R1: 03 Jan · R2: 18–24 Jan · Final: 19–21 Feb)</span></div>
+  <div class="footer"><span>SeaBeacon-LEO · Team TESTBENCHERS · Ingenium PRAGYAN'27</span><span>Slide 11 / 12 · Dates match extended Unstop timeline (R1: 03 Jan · R2: 18–24 Jan · Final: 19–21 Feb)</span></div>
 </section>
 
 <!-- ==================== SLIDE 12: INNOVATION & ROADMAP ==================== -->
@@ -1024,7 +1024,7 @@ def build_html() -> str:
     </div>
     <div class="card" style="border-top:3px solid #F43F5E;">
       <h3 style="color:#FCA5A5;">6. Week-1 Gate &amp; Calibration</h3>
-      <p>Pre-built T1–T4 bench suite + RTL-SDR CW independent check + post-run NEES calibration (<code>c_ls</code>) ensure measured credibility before the final.</p>
+      <p>Pre-built T1–T4b bench suite + RTL-SDR CW independent check + post-run NEES calibration (<code>c_ls</code>) ensure measured credibility before the final.</p>
     </div>
   </div>
 
@@ -1052,7 +1052,7 @@ def build_html() -> str:
     </p>
   </div>
 
-  <div class="footer"><span>SeaBeacon-LEO · Team TESTBECHERS · Ingenium PRAGYAN'27 · Domain: Space Tech (PS-03)</span><span>Slide 12 / 12 · Thank you — Questions welcome</span></div>
+  <div class="footer"><span>SeaBeacon-LEO · Team TESTBENCHERS · Ingenium PRAGYAN'27 · Domain: Space Tech (PS-03)</span><span>Slide 12 / 12 · Thank you — Questions welcome</span></div>
 </section>
 
 </body>

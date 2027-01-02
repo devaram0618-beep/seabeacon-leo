@@ -1,5 +1,5 @@
 """Build an editable native 12-slide widescreen 16:9 PowerPoint (.pptx) companion deck
-for Team TESTBECHERS (Ingenium PRAGYAN'27, PS-03) matching the PDF submission deck.
+for Team TESTBENCHERS (Ingenium PRAGYAN'27, PS-03) matching the PDF submission deck.
 """
 from __future__ import annotations
 
@@ -14,7 +14,7 @@ from pptx.util import Inches, Pt
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "docs" / "round1_assets"
-PPTX_OUT = ROOT / "docs" / "SeaBeacon-LEO_Round1_Abstract_TESTBECHERS.pptx"
+PPTX_OUT = ROOT / "docs" / "SeaBeacon-LEO_Round1_Abstract_TESTBENCHERS.pptx"
 
 BG = RGBColor(0x07, 0x11, 0x20)
 CARD = RGBColor(0x10, 0x20, 0x3A)
@@ -95,7 +95,7 @@ def _header(slide, eyebrow, title, pill, slide_no):
     sep.fill.solid()
     sep.fill.fore_color.rgb = BORDER
     sep.line.fill.background()
-    _text(slide, 0.55, 7.10, 9.0, 0.26, "SeaBeacon-LEO  ·  Team TESTBECHERS  ·  Ingenium PRAGYAN'27  ·  Space Tech (PS-03)", size=8.5, color=MUTED)
+    _text(slide, 0.55, 7.10, 9.0, 0.26, "SeaBeacon-LEO  ·  Team TESTBENCHERS  ·  Ingenium PRAGYAN'27  ·  Space Tech (PS-03)", size=8.5, color=MUTED)
     _text(slide, 10.8, 7.10, 2.0, 0.26, f"Slide {slide_no} / 12", size=8.5, color=MUTED, align=PP_ALIGN.RIGHT)
     return pb
 
@@ -197,7 +197,7 @@ def build_pptx() -> None:
         _text(s, xx + 0.14, 3.08, 3.64, 0.30, t, size=12, color=col, bold=True)
         _bullets(s, xx + 0.12, 3.45, 3.66, 0.95, items, size=10.5)
     _table(s, 0.55, 4.75, 12.23, 2.10, [
-        ["PS-03 Deliverable", "SeaBeacon-LEO Implementation", "Status (31 Dec 2026)"],
+        ["PS-03 Deliverable", "SeaBeacon-LEO Implementation", "Status (02 Jan 2027)"],
         ["Low-cost beacon", "ESP32 + Ra-02 (433 MHz) + NEO-6M + SOS (~₹1.2k–1.6k core; ~₹2.15k–3.4k total)", "HW pending · FW hardened"],
         ["Ground payload replica", "ESP32 + Ra-02 FEI receiver + RTL-SDR CW check (when available)", "Host SW complete"],
         ["Position + uncertainty", "Blind LM solver: lat/lon, bias, drift, A/B, 2×2 cov, NEES", "Verified VIRTUAL"],
@@ -307,7 +307,7 @@ def build_pptx() -> None:
     _box(s, 0.55, 1.25, 12.23, 0.85, line_rgb=BLUE)
     _text(s, 0.70, 1.34, 11.9, 0.65,
           "22-Byte Big-Endian Frame:   [0] flags  |  [1–4] beacon_id  |  [5–6] seq  |  [7–10] utc_s (since 2026)  |  [11–13] lat (int24)  |  [14–16] lon (int24)  |  [17–18] status (hAcc)  |  [19] train_idx/len  |  [20–21] CRC-16\n"
-          "LoRa 125 kHz · CR 4/5 · Sync 0x12 · Preamble 8 · HW CRC + App CRC-16 · 1,000 test vectors · GNSS_OK=0 zeroes lat, lon & status (hAcc in status B17–18)",
+          "LoRa 125 kHz · CR 4/5 · Sync 0x12 · Preamble 8 · HW CRC + App CRC-16 · 1,000 test vectors · GNSS_OK=0 zeroes lat, lon & hAcc (in status B17–18; flags B0 kept)",
           size=9.6, color=WHITE, bold=True)
     s.shapes.add_picture(str(ASSETS / "fig_quantization.png"), Inches(0.55), Inches(2.30), width=Inches(6.65))
     _table(s, 7.45, 2.30, 5.33, 2.15, [
@@ -397,7 +397,7 @@ def build_pptx() -> None:
     _bullets(s, 6.93, 1.72, 5.68, 1.78, [
         "ESP32, Ra-02, NEO-6M & borrowed RTL-SDR arrival (~4 Jan 2027 est.).",
         "PlatformIO compile/flash + g++ host check (frame_host_test.cpp).",
-        "Measure real SYNC USB latency, T1–T4 gate & ≥20 passes for c_ls.",
+        "Measure real SYNC USB latency, T1–T4b gate & ≥20 passes for c_ls.",
     ], size=10.2)
     _table(s, 0.55, 3.85, 12.23, 2.00, [
         ["Test", "Procedure", "Metrics", "Pass Target [TARGET]"],
@@ -416,9 +416,9 @@ def build_pptx() -> None:
     s = prs.slides.add_slide(blank)
     _header(s, "10 · Execution Plan, Cost & Risks", "Schedule to NIT Trichy Final, Power Budget & Risk Matrix", "Cost & Power: 10 pts", 11)
     for i, (dt_s, lbl, sub, col) in enumerate([
-        ("NOW · 31 Dec", "Software Done", "M3–M18 · 36/36 tests", GREEN),
+        ("NOW · 02 Jan", "Software Done", "M3–M18 · 36/36 tests", GREEN),
         ("03 Jan 2027", "Round 1 (Ext.)", "Unstop Abstract", CYAN),
-        ("04–10 Jan est.", "H1 Week-1 Gate", "Flash · T1–T4 · SDR", AMBER),
+        ("04–10 Jan est.", "H1 Week-1 Gate", "Flash · T1–T4b · SDR", AMBER),
         ("18–24 Jan 2027", "Round 2 Online", "≥50% working HW", BLUE),
         ("19–21 Feb (20 Feb)", "NIT Trichy Final", "15-min live demo", VIOLET),
     ]):
@@ -444,7 +444,7 @@ def build_pptx() -> None:
         "3,000 mAh derated 0.6×: ~10 d dev-board est. (MEASURE-ME).",
     ], size=10.2)
     _box(s, 7.08, 4.80, 5.70, 1.80, line_rgb=VIOLET)
-    _text(s, 7.25, 4.95, 5.35, 0.30, "Team TESTBECHERS · Scope Cut Order", size=12, color=VIOLET, bold=True)
+    _text(s, 7.25, 4.95, 5.35, 0.30, "Team TESTBENCHERS · Scope Cut Order", size=12, color=VIOLET, bold=True)
     _bullets(s, 7.22, 5.32, 5.4, 1.20, [
         "5/5 members registered on Unstop (HW/FW · RF/Est · Drift/UI).",
         "Cut order: live weather (cache) → TXACK → UI polish.",
@@ -460,7 +460,7 @@ def build_pptx() -> None:
         ("3. Blind Anisotropic Solver", "Full 2×2 cov + A/B mirror candidates + bias/drift fit; AST-enforced blindness wall.", VIOLET),
         ("4. Bias-Learning EKF", "Learns unmodelled ocean/wind bias [bE, bN] to keep search areas tight during GNSS outages.", GREEN),
         ("5. Zero-ML Offline Stack", "Pure physics, 85 published OpenDrift classes, deterministic REPLAY, permanent honesty badges.", BLUE),
-        ("6. Week-1 Gate & Calibration", "Automated T1–T4 + SDR CW monitor + post-run NEES c_ls calibration before final claims.", RED),
+        ("6. Week-1 Gate & Calibration", "Automated T1–T4b + SDR CW monitor + post-run NEES c_ls calibration before final claims.", RED),
     ]):
         row, col_i = divmod(idx, 3)
         xx = 0.55 + col_i * 4.15
