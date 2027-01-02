@@ -1,0 +1,42 @@
+SeaBeacon-LEO — Licensing & Third-Party Attribution
+====================================================
+
+Copyright (c) 2026-2027 Team TESTBENCHERS (Ingenium PRAGYAN'27, Space Tech PS-03)
+Repository: https://github.com/devaram0618-beep/seabeacon-leo
+
+1. Project Source Code & Documentation
+--------------------------------------
+Except for the third-party datasets and components listed below, the source code,
+firmware starters, bench scripts, dashboard, and documentation authored by Team
+TESTBENCHERS in this repository are currently shared for hackathon review and
+demonstration (final open-source license selection pending; all other rights
+reserved until a formal license grant is added).
+
+2. Third-Party Datasets & Attribution
+-------------------------------------
+- `config/OBJECTPROP.DAT` and derived `config/leeway_classes.json`:
+  - **License:** GNU General Public License v2.0 (GPL-2.0) — upstream OpenDrift
+    table provenance (`https://github.com/OpenDrift/opendrift/blob/master/opendrift/models/OBJECTPROP.DAT`).
+  - **Source citations:** USCG R&D Center (Allen & Plourde, 1999; Allen, 2005);
+    Breivik & Allen (2008); Breivik et al. (2012).
+  - These files remain subject to the GPL-2.0 terms from upstream OpenDrift.
+    No leeway coefficients in this repository are invented or modified beyond
+    unit conversion and the explicit alias `fishing_vessel_default -> FISHING-VESSEL-1`.
+
+- `web/src/data/coastline.json`:
+  - **Source:** Natural Earth 50m land polygons (clipped to Indian Ocean / Bay of Bengal).
+  - **License:** Public Domain (`https://www.naturalearthdata.com/about/terms-of-use/`).
+
+- Weather & Ocean Current Integration (optional online fetch; offline cache/synthetic fallback):
+  - **Source:** Open-Meteo Forecast & Marine APIs (`https://open-meteo.com/`).
+  - **License:** CC BY 4.0 (attribution displayed in the dashboard and docs when online).
+
+- `config/tle/default.tle`:
+  - **Source:** NOAA 20 (JPSS-1, NORAD 43013) public orbital elements fetched from
+    `https://tle.ivanstanojevic.me/api/tle/43013` (epoch `2026-12-30T02:12:17Z`).
+
+3. Third-Party Software Dependencies
+------------------------------------
+Runtime, firmware, and build dependencies (e.g., NumPy, SciPy, sgp4, pyproj,
+FastAPI, Shapely, Leaflet, React, RadioLib, TinyGPSPlus) are not vendored here
+and remain under their respective upstream licenses.

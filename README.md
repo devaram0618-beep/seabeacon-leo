@@ -81,3 +81,6 @@ python tools/bench/sdr_cw_monitor.py --virtual
 - API binds `127.0.0.1:8000` by default.
 - Control routes (`POST /api/v1/run/start`, `stop`, `ack`) require `X-API-Key` (env `SEABEACON_API_KEY` or git-ignored `config/local.yaml`, constant-time compare).
 - Truth logs live strictly in `data/truth/<run_id>.json`, never in SQLite, never imported by solver/tracker, and never served while a run is active.
+
+## License & Attribution
+See [LICENSE](LICENSE) for full details. In summary, `config/OBJECTPROP.DAT` and derived `config/leeway_classes.json` retain upstream **GPL-2.0** provenance (OpenDrift / USCG Allen & Plourde 1999; Allen 2005; Breivik et al. 2012), `web/src/data/coastline.json` is Natural Earth 50m (public domain), and optional online weather/current fetches use Open-Meteo (CC BY 4.0). Team TESTBENCHERS code is currently shared for hackathon review (final license selection pending).
